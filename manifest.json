@@ -1147,6 +1147,14 @@
     "url": "https://github.com/guglielmo/geojson-italy"
    }
   },
+  "boundaries/italia/regioni/lazio/province/rm/comuni/roma/zone-urbanistiche/zone-urbanistiche.geojson": {
+   "kind": "boundaries",
+   "bytes": 451867,
+   "sha256": "125553e0a31a377297127f2e4e6b8cf06b9a17c03ab93d000798c307949115e7",
+   "features": 155,
+   "license": "unknown",
+   "meta": {}
+  },
   "boundaries/italia/regioni/lazio/province/rm/rm.geojson": {
    "kind": "boundaries",
    "bytes": 38834,
