@@ -3703,7 +3703,7 @@
     "url": "https://github.com/guglielmo/geojson-italy"
    }
   },
-  "layers/italia/regioni/lazio/province/rm/comuni/roma/centri-sociali/centri-sociali.geojson": {
+  "layers/sociali/italia/regioni/lazio/province/rm/comuni/roma/centri-sociali/centri-sociali.geojson": {
    "kind": "layers",
    "bytes": 28674,
    "sha256": "2f124f163a0cdddbf6b6451043aeddd8b611226c40bca4ea6f6b57d29d7dfd92",
@@ -3717,7 +3717,7 @@
     "url": "https://www.openstreetmap.org/copyright"
    }
   },
-  "layers/italia/regioni/lazio/province/rm/comuni/roma/csaq/csaq.geojson": {
+  "layers/sociali/italia/regioni/lazio/province/rm/comuni/roma/csaq/csaq.geojson": {
    "kind": "layers",
    "bytes": 50408,
    "sha256": "bbdee6cd7bc3f1f6c252c4a65c32d8c9b24f0aa3786206576c05aa081d8de883",
