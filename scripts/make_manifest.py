@@ -16,7 +16,7 @@ THEMES = {
     "sociali": "Sociali",
     "urbanistici": "Urbanistici",
 }
-KEYS = ("name", "group", "color", "source", "url")
+KEYS = ("name", "group", "color", "source", "url", "item")
 
 
 def geometry_of(features):
@@ -36,6 +36,17 @@ for p in sorted(list(base.rglob("*.geojson")) + list(base.rglob("*.csv"))):
     if p.suffix == ".geojson":
         data = json.loads(raw)
         meta = dict(data.get("meta") or {})
+        side = p.parent / "metadata.json"  # an "item" in the metadata.json of the folder is the kind of area ("Quartiere"), shown before the name in the map popup
+        if side.exists() and "item" not in meta:
+            item = json.loads(side.read_text(encoding="utf-8")).get("item")
+            if item:
+                meta["item"] = item
+        if "item" not in meta:  # regions, provinces and municipalities: the kind comes from the folder (regioni/abruzzo/abruzzo.geojson)
+            kind = {"regioni": "Regione", "province": "Provincia", "comuni": "Comune"}.get(p.parent.parent.name)
+            if kind and p.stem == p.parent.name:
+                meta["item"] = kind
+            elif p.stem in ("regioni", "province", "comuni"):  # a file with all the areas of the level
+                meta["item"] = {"regioni": "Regione", "province": "Provincia", "comuni": "Comune"}[p.stem]
         features = data.get("features", [])
         n, geom = len(features), geometry_of(features)
     else:

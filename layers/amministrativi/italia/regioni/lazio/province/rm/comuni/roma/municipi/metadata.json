@@ -1,6 +1,7 @@
 {
   "title": "Municipi di Roma (15)",
   "type": "amministrativi",
+  "item": "Municipio",
   "features": 15,
   "crs": "EPSG:4326",
   "id_field": "municipio",

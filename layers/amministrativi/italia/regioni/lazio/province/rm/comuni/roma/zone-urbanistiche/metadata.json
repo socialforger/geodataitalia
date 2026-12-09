@@ -8,6 +8,7 @@
   "attribution": "Fonte: Roma Capitale - Geoportale di Roma Capitale (CC BY 4.0 / Art. 52 D.Lgs. 82/2005)",
   "modifications": "Geometry simplified (about 3 m), Z coordinate removed, attributes reduced to cod, nome, municipio.",
   "type": "amministrativi",
+  "item": "Zona urbanistica",
   "features": 155,
   "crs": "EPSG:4326",
   "territory": {

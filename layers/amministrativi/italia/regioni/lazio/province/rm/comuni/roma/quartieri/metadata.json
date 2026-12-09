@@ -1,6 +1,7 @@
 {
   "title": "Quartieri di Roma Capitale (334, geografia 2026)",
   "type": "amministrativi",
+  "item": "Quartiere",
   "features": 334,
   "crs": "EPSG:4326",
   "id_field": "codice",

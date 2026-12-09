@@ -3,8 +3,8 @@
  "files": {
   "layers/amministrativi/italia/regioni/abruzzo/abruzzo.geojson": {
    "kind": "amministrativi",
-   "bytes": 43134,
-   "sha256": "ebe844060a125995577617ffe7a4ebd173519a9557bc67c3a35da927bc467e08",
+   "bytes": 43151,
+   "sha256": "32cc0e54928b169744cf873e3e7a5a8f7dc5d048d44d8396663e4eb5a74c204e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -13,13 +13,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/aq/aq.geojson": {
    "kind": "amministrativi",
-   "bytes": 31660,
-   "sha256": "fb41534ca09dfbc4402476aebe9f523f85d08c9196a95316a7a647b7e057eb72",
+   "bytes": 31679,
+   "sha256": "b71317bc82e5c54ba7e201efc779e3dee74e460b7a0993d4a65472f75083d6c8",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -28,13 +29,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/aq/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 265580,
-   "sha256": "ed6c6bd7753fbadd6cc090a7771cf9faf876c644c39871219e19ae6744234a80",
+   "bytes": 265596,
+   "sha256": "48835be462dc7d0ed1d3d11deacbc54a5f56017612f32cd34900f608140eb09a",
    "features": 108,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -43,13 +45,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/ch/ch.geojson": {
    "kind": "amministrativi",
-   "bytes": 20590,
-   "sha256": "101cec824210d662ac065e5c7244089f14da54c494f9e623c99dd4023f784ec2",
+   "bytes": 20609,
+   "sha256": "75a420bd32148d3f89d0e39d59d9e2867e2b9fa6f03d9443c97bf85af4fca9a5",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -58,13 +61,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/ch/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 220147,
-   "sha256": "8b576db5c026e394bc86e94b7a8cb9af4f6160d57cbea061830db7ec00ea352b",
+   "bytes": 220163,
+   "sha256": "14cef5cdf6a18808d0f84829d827bc88f2729728ec01ef613f85f9fd2f8372b3",
    "features": 104,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -73,13 +77,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/pe/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 92940,
-   "sha256": "2d1dca51c9e442ad9dda5d2b68bd1ca10ac75731d4e81f820ba74841c687ee40",
+   "bytes": 92956,
+   "sha256": "135ca7d49a0af736a99c0381cf1f5844023295f8738eecb992cfc8a615a3af09",
    "features": 46,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -88,13 +93,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/pe/pe.geojson": {
    "kind": "amministrativi",
-   "bytes": 14820,
-   "sha256": "a7f324927d011b92fbfc852e3973e93b8a3c0b89505a6027c1048ba72ce9696b",
+   "bytes": 14839,
+   "sha256": "4c4d7f367bdb7ad380555e9b76e7e0c9c18f2b19ede23f46942a81ef487453fe",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -103,13 +109,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 79632,
-   "sha256": "8d4c718ce248833b57a4899cabdf276620ef809790d7a53b174edc528702d849",
+   "bytes": 79651,
+   "sha256": "b0496385f60f4af83be327f13ed21e0fd8d3c33696dd57fb43ad29591a978dbf",
    "features": 4,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -118,13 +125,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/te/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 116739,
-   "sha256": "566446c8b1f2eadd8f0edd6613735b233f8151dd98c8d7ec8deb68a8ffcf9035",
+   "bytes": 116755,
+   "sha256": "048ff0257ecfbfba6a241f37d86d245793664815a9d194668d0a76b671a4126e",
    "features": 47,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -133,13 +141,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/te/te.geojson": {
    "kind": "amministrativi",
-   "bytes": 13376,
-   "sha256": "b39b4fec255a95065b168b607ccbcabbff79c1d88421e6b3e7ff178ab1ff893e",
+   "bytes": 13395,
+   "sha256": "e23656f2ae9a5c6658d6bb2cd61bcfa24f7716561e0ffb9529b94dfbb2e536b1",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -148,13 +157,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/basilicata.geojson": {
    "kind": "amministrativi",
-   "bytes": 43330,
-   "sha256": "e68a4a3e7f8eaeaaaf911b2662fa392465cab195610403156542b39db2fe1274",
+   "bytes": 43347,
+   "sha256": "2c112aabb463c9bc0b1f58d5381130f260b800ab7578a751f63a2272a3365de5",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -163,13 +173,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/mt/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 120792,
-   "sha256": "184215d99bf9c953c8fc3ec3c7c885fe173fdd77aa2cd5ee46ab44e2429d57f9",
+   "bytes": 120808,
+   "sha256": "dfe8b9e1e60c4b4a168fdfcf2426677ffe17c11894276a93c36c9acf0c2cb773",
    "features": 31,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -178,13 +189,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/mt/mt.geojson": {
    "kind": "amministrativi",
-   "bytes": 22870,
-   "sha256": "ba626c3e462ed22f6c475c7cfb0babb53e08b384f97a9dcb8a13844f9be5f753",
+   "bytes": 22889,
+   "sha256": "248f8f1acd886fb3b4fe003a324afeea0b88e2157f40dd04757ca8edb49214d6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -193,13 +205,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 68762,
-   "sha256": "e2b9a99649615842fc85821fb22dfa80334328cf962eec3aef89e67a7e5e1912",
+   "bytes": 68781,
+   "sha256": "5d3d27a0eaaf9d7ec3c7f9618857f90126100353ba3b0c37a22b4848107e1b74",
    "features": 2,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -208,13 +221,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/pz/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 326407,
-   "sha256": "abdc6877f6033210b31f2ddf0fae7670a41a7def54ad7be7858b18a93c31c4c9",
+   "bytes": 326423,
+   "sha256": "709ad5793da9b4fc6d7f0b0a327f675b758a9ee0af3d3899a5eea6217d15409e",
    "features": 100,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -223,13 +237,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/pz/pz.geojson": {
    "kind": "amministrativi",
-   "bytes": 46159,
-   "sha256": "19b7def33fc274e0a2cf1327218d79ca74685d642de270ba66d5804ccdbca418",
+   "bytes": 46178,
+   "sha256": "a75b223f54b171ccae905676b4996e926b634d91d9bf4511b7915c243dc4eeb3",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -238,13 +253,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/calabria.geojson": {
    "kind": "amministrativi",
-   "bytes": 55369,
-   "sha256": "41b98e4836a3d805826206366f7f75f2c55a9ee4177c98f86cd536f65f90c259",
+   "bytes": 55386,
+   "sha256": "2f980cc2a976b42928ba0238786046360b3b29e0f27a3b41e00020d1ab5b3f6c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -253,13 +269,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cs/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 434183,
-   "sha256": "3b8d8707b32899f82f91f4b5ea2d673a4e05a2097483f4acffa0dde97b6bbf59",
+   "bytes": 434199,
+   "sha256": "808d0cfa047fcf8a2aa99932c546538438ee7f5666605e8c2341c2d831356a56",
    "features": 150,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -268,13 +285,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cs/cs.geojson": {
    "kind": "amministrativi",
-   "bytes": 38056,
-   "sha256": "8a98e87b1736f763e8dc64a1f1ae8a9ed3ca8a96425eb7fd34cbb44c1933b5ae",
+   "bytes": 38075,
+   "sha256": "be23e711db14fecafe6f262070abb3fadb39c73d5778b5e663c4f8ac70ace228",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -283,13 +301,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cz/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 211858,
-   "sha256": "24b508eae2f345d7a04b86bcdec1fe9ebb1678a51333c0ec08f353fd63f78829",
+   "bytes": 211874,
+   "sha256": "4673ac36864b1ca3d45e1935ef59b3e355f96ad21084b0adaf3bb2341b917a5a",
    "features": 80,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -298,13 +317,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cz/cz.geojson": {
    "kind": "amministrativi",
-   "bytes": 25503,
-   "sha256": "fb4a5e831529ce555058daff1ccc480b53e940f9bbab06dc7746bb31b7304648",
+   "bytes": 25522,
+   "sha256": "56a5318848204de7de8c16ab8c90c2003d23f7e0d388d010aa2d82c95a4673f6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -313,13 +333,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/kr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 102232,
-   "sha256": "e50c84036ff4a71be6fab8c4c7a88cdce7c49ff84d34be220a7c20883ea63e1c",
+   "bytes": 102248,
+   "sha256": "88010dfe131abd48ae8022942e16daa05bee80e5d41fe7428822176c9c6c9ebe",
    "features": 27,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -328,13 +349,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/kr/kr.geojson": {
    "kind": "amministrativi",
-   "bytes": 18501,
-   "sha256": "8ef0f151f81d07592d3fe52bf1029ad2348afe2f8037a06db1ea5fc9bf4cdd35",
+   "bytes": 18520,
+   "sha256": "461869107a8a4811b0eaca86062d7625bbfb37283a5d6dcbd1809cb2cfa64579",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -343,13 +365,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 117713,
-   "sha256": "9b6418edafdd987572ba99dedec52c53101f83029093127a00699201e4c938df",
+   "bytes": 117732,
+   "sha256": "7e93ab28c6e446ae290875b8abac6e67462f4f01639054afe728f451df324f35",
    "features": 5,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -358,13 +381,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/rc/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 267321,
-   "sha256": "a7e3e65208cfd2981f6e01802d716bd91a3d12421706c3385612bffdda78374e",
+   "bytes": 267337,
+   "sha256": "4d26a777be61e327b095d0eac282593b74a48ba0b68821bd911e2e82b22b7154",
    "features": 97,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -373,13 +397,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/rc/rc.geojson": {
    "kind": "amministrativi",
-   "bytes": 21567,
-   "sha256": "0293e7254a3de4470b05d9c72e45af3b1c5ddd5b186420ea1485a62266468a83",
+   "bytes": 21586,
+   "sha256": "1c97d57b1a35c47cf96fe8651f4243f07ecf20291b0fa8a0b0f6f3f8328e2712",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -388,13 +413,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/vv/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 117973,
-   "sha256": "3d32291150b5c2b068a4efd0557843bb83f1cfadc0e4d117ff198db3cc68bf56",
+   "bytes": 117989,
+   "sha256": "37bbf70519a207aee8ac3ebdba3cd01db9b7524d47881e520f27a77c6342fb65",
    "features": 50,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -403,13 +429,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/vv/vv.geojson": {
    "kind": "amministrativi",
-   "bytes": 15188,
-   "sha256": "20b9625aae75ad7b267c988864affe7f6376a25b88f02861a3d869c83e4ed70f",
+   "bytes": 15207,
+   "sha256": "e3c5eac26ae365da796197e10b31b644d95e9a3b3492bba9b6ef54b599c1e71d",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -418,13 +445,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/campania.geojson": {
    "kind": "amministrativi",
-   "bytes": 70711,
-   "sha256": "50d6f20fde6e2adf77925cea7468cd4ccf1fdf477f26bd9e6c57def632be4d8f",
+   "bytes": 70728,
+   "sha256": "08acb33694d8286daea33480844a2c94b36e8949babb7161e06015b8bd664ef9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -433,13 +461,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/av/av.geojson": {
    "kind": "amministrativi",
-   "bytes": 23714,
-   "sha256": "3bcedce683e3c6967143eb56428dac5724455a3f23fb0fdc955487433cebeeb4",
+   "bytes": 23733,
+   "sha256": "48bf3b863a6d6cc6ef1d6a0a8191de83f3c3f3d9cea8f989b2979500f25e395c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -448,13 +477,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/av/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 226233,
-   "sha256": "6dce5e0e7eb2f5841442679bb98e2c21da8a595d367ae8e2a0034fa94d0b85ac",
+   "bytes": 226249,
+   "sha256": "3106e5bf02cd46992c166c77ff7991afbbbc860b408438247fc23dd9b6659fb6",
    "features": 118,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -463,13 +493,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/bn/bn.geojson": {
    "kind": "amministrativi",
-   "bytes": 23249,
-   "sha256": "2a322c6a49d74694b7b1f6b41a53fe3e23329f8b9453ad3a1ae7ddc5af2d1b59",
+   "bytes": 23268,
+   "sha256": "4f00eb11ae2ecd148e49562639882d6f892fd5e9ff5f7bb41d20d227294f1c88",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -478,13 +509,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/bn/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 172833,
-   "sha256": "adb4e8d224987fa0a17ffc280e51d69f27d50b22b8bfba2e4f8e49c0e892c633",
+   "bytes": 172849,
+   "sha256": "ae37f731194bcc30aa2a372628dba1a82d62c9609da55852569d8b35ad0391df",
    "features": 78,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -493,13 +525,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/ce/ce.geojson": {
    "kind": "amministrativi",
-   "bytes": 21798,
-   "sha256": "5cb9dfb62f0aa499b75601b62779d7a6125889fa5d5c67ef4b4be0384a3721b1",
+   "bytes": 21817,
+   "sha256": "3f5d5cc5dbf415299a7c0dad24e48381dc52f73fa013459434fa8f3a54462d1e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -508,13 +541,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/ce/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 221373,
-   "sha256": "d57a15957ac5813366cc17813995a5672e68858a9fd10c365681063f984faf77",
+   "bytes": 221389,
+   "sha256": "9f558d50ca097b58070ab00b2f2e00137d468229c9f5df9b945a4a177ac4eaf9",
    "features": 104,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -523,13 +557,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/na/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 159582,
-   "sha256": "ca2aa7c1874ab7ecc7a20dd5a3ad904a5199070662d0298b489c2d9cded8798b",
+   "bytes": 159598,
+   "sha256": "4c4316cc072489484d29d09fd368f15419bfa8527b42a3bcc0982988c4ce9fbe",
    "features": 92,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -538,13 +573,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/na/na.geojson": {
    "kind": "amministrativi",
-   "bytes": 33077,
-   "sha256": "b31914d55622a56db712cccf627c2e48c46b9a49b75ac7ee7ae1468fb5218197",
+   "bytes": 33096,
+   "sha256": "87df30dc4c92accf87b10c8974ba857f60ee631b607f015f93526dd9144a95fe",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -553,13 +589,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 134626,
-   "sha256": "f57aa2d33cd64afc021544c4079049f1936d286ab9d8f801e7f7c4feae97d00e",
+   "bytes": 134645,
+   "sha256": "76c4a92ca023271c43862ea4368daf7df94aa01ef9555fe90e76751fdaf80010",
    "features": 5,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -568,13 +605,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/sa/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 364378,
-   "sha256": "c8ad75ebf6e311711840839bb95f391114077b7cd874ecca03e5068374215cb2",
+   "bytes": 364394,
+   "sha256": "492a55c45d27fab70c8fe809efdebbb9ef4743257e456895f03edc8e1d9b29ea",
    "features": 158,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -583,13 +621,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/sa/sa.geojson": {
    "kind": "amministrativi",
-   "bytes": 33876,
-   "sha256": "b4aad46394a1adc2913f445922210b39bd95f2d32b6a18a374661a36556de1e0",
+   "bytes": 33895,
+   "sha256": "e32355f442ff3a212d3b1d757542292ed810a55572260867513c3c3a2374cee6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -598,13 +637,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/emilia-romagna.geojson": {
    "kind": "amministrativi",
-   "bytes": 86150,
-   "sha256": "80550dbc9bbb8971a57813af39e29266d37784cc36e8d85af833371265f262f4",
+   "bytes": 86167,
+   "sha256": "246b6ab06a77c1e9bcccdedd3ef1e35d83d90d77cf18578d1b22a52a380894a2",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -613,13 +653,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/bo/bo.geojson": {
    "kind": "amministrativi",
-   "bytes": 24994,
-   "sha256": "574bf698770b0b5085db32846cdb367b0c268768ce6e90280b403c29c93c343b",
+   "bytes": 25013,
+   "sha256": "0db0637a5e226ea5e663e97da1721b8b76052ec1270447188990ee91dc1e7f97",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -628,13 +669,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/bo/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 184116,
-   "sha256": "e39d075c8c371972c754bdf1eb2c0fa314ead3cc9ed6d9416a9351ce03547c54",
+   "bytes": 184132,
+   "sha256": "113efeda4b68697c9cc06b2cbfffcce96c79b4597a34258ce8ab9b586eee052e",
    "features": 55,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -643,13 +685,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fc/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 107056,
-   "sha256": "115727578c51ef9629d2d803c3dce2b67e22943275ae9511653d5d66ffb78e01",
+   "bytes": 107072,
+   "sha256": "f717c1fa1413aff34dcfdbc479ff21605424e6c114ba357421e172f394e71f50",
    "features": 30,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -658,13 +701,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fc/fc.geojson": {
    "kind": "amministrativi",
-   "bytes": 16431,
-   "sha256": "d03026f98567d5e777d99ac6104d618fa58ee50e7b981825a033e4c336e0ea99",
+   "bytes": 16450,
+   "sha256": "0bb02cf356699df889885929b45ce425d84587ec09f783a42e1b1adf86f714da",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -673,13 +717,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fe/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 86659,
-   "sha256": "26af205d88a8e554a2bbaec99182a07eae3a2020914cef7274f62b12f67c93c9",
+   "bytes": 86675,
+   "sha256": "55d73a12c270630d3e36eac4d4185466b214b5547bb1c0f5e33242e50e493a91",
    "features": 21,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -688,13 +733,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fe/fe.geojson": {
    "kind": "amministrativi",
-   "bytes": 20787,
-   "sha256": "879e945db00a43f0addce35c1d6796dd90cee089694da614fa208b74ef7e0e46",
+   "bytes": 20806,
+   "sha256": "a8a14c0b68077c20c9d1fee875b5d583d8701b0cda513ce6498ed51ff55ff698",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -703,13 +749,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/mo/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 141566,
-   "sha256": "8096e0209a9e07546f0eec197a34f2a1ea7d07b0dc3d7ad104f1427fae4e2a3c",
+   "bytes": 141582,
+   "sha256": "459fdcad5ff76244d5e08fc4cd71086dabd371f5cc3d704c981d31c144a3e98c",
    "features": 47,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -718,13 +765,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/mo/mo.geojson": {
    "kind": "amministrativi",
-   "bytes": 20369,
-   "sha256": "ae2bb7052fa0b8fe8d1201d9068ce441808947e550bed590fa71e6bb40cf2518",
+   "bytes": 20388,
+   "sha256": "795b7a7c3821c94f14eeff96973727954905c2b166baa774e7cbe9a12096f6ed",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -733,13 +781,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pc/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 140039,
-   "sha256": "b5626fa5216cb5be70d9c4d1adc765e46c9947ea2eaece84700edf5a5e22f26a",
+   "bytes": 140055,
+   "sha256": "923ba2b953abfd37044f91e587517965c69d0f3a37b8b66b4b842daf0c995195",
    "features": 46,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -748,13 +797,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pc/pc.geojson": {
    "kind": "amministrativi",
-   "bytes": 26613,
-   "sha256": "aca4307e9fca72891dbbcf4c718373ca0f8a7f27bea47e70d6c6359b37362f7f",
+   "bytes": 26632,
+   "sha256": "bb14669b4a43ae4c5f26f3c03d9d49c72f58a843e578ebc719b9798f6c5045d0",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -763,13 +813,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 147657,
-   "sha256": "701c7cd8830e0a06f1644b8c2ec444cb6406fd25e413cad62c44ab2f975ce5dd",
+   "bytes": 147673,
+   "sha256": "e3a9ca0b5b2a428f3f45b48446f27f2844f6ca7039d16e098ad29321a4a60af1",
    "features": 44,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -778,13 +829,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pr/pr.geojson": {
    "kind": "amministrativi",
-   "bytes": 21353,
-   "sha256": "a6a0fce5eaf5885fe8b6ccbaee025ef085d2ea034cae139a266dcc55d8370948",
+   "bytes": 21372,
+   "sha256": "8324b597033ba47272927e46a6df770e0681a27fac4b9df14a1b66a30833d8c4",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -793,13 +845,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 181311,
-   "sha256": "7550198ccfc903afcdd5e9286effc27c746334a603ecf90c2ded9560f1ee79ea",
+   "bytes": 181330,
+   "sha256": "f34d0c8a5af963cd2c693aa800bdacb2b897a460b55fd95253c2254c713700d6",
    "features": 9,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -808,13 +861,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/ra/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 59331,
-   "sha256": "7be9cff2526166aa6787f07b345a0fa6902f25cade2722f7ae94c2746d14057c",
+   "bytes": 59347,
+   "sha256": "f9858af60c36e8f18548bafa5504d8b83dba13c5e66fe540dc76683d170c8699",
    "features": 18,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -823,13 +877,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/ra/ra.geojson": {
    "kind": "amministrativi",
-   "bytes": 17373,
-   "sha256": "ea94a1c0f75b9dc44abecfda3349f8b560b739eff75bbed3be2646bb3bc3a4ac",
+   "bytes": 17392,
+   "sha256": "a1804c568102dbc2411e0643059f0604296c9f5c5d74770f158269d610340d19",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -838,13 +893,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/re/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 109853,
-   "sha256": "c1fab2a2322592ebf361c5351737adffdecf7fac5a8f0ab1871cf38df75cde82",
+   "bytes": 109869,
+   "sha256": "9e34e6bd34cf850aa1a81c29480a0a8619f23f56a213db82b7178ca9db913b12",
    "features": 42,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -853,13 +909,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/re/re.geojson": {
    "kind": "amministrativi",
-   "bytes": 17299,
-   "sha256": "d1136ddf2f48007318d4f21bf0195c79e0453f905610bb2c79b939d4f36520db",
+   "bytes": 17318,
+   "sha256": "b77f16f0994298bc97194144079a5906240e5d968b2edbc285c50c2f66cd14b0",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -868,13 +925,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/rn/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 73878,
-   "sha256": "e739c79189863b2f44e37a2767c385f7855e44a47709b42c09b3132b10cab1dd",
+   "bytes": 73894,
+   "sha256": "08d67e18e02ed26023bd0c12a5ac8345fe7afe2d2edb5357f4f705d0f3ff694c",
    "features": 27,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -883,13 +941,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/rn/rn.geojson": {
    "kind": "amministrativi",
-   "bytes": 18274,
-   "sha256": "441e47a09888395eb840f66d3514223a5099ba756820d9ce60f44bc30f39fabb",
+   "bytes": 18293,
+   "sha256": "15fc454b78168eef94216dc08610cdfdce087362af2d008e4fea1bc8fbb55496",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -898,13 +957,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/friuli-venezia-giulia.geojson": {
    "kind": "amministrativi",
-   "bytes": 45414,
-   "sha256": "1c0bd77dbbfd65da563ac5d72544bb78ef6dd94a42ded40c7d200c8c8ae01c4d",
+   "bytes": 45431,
+   "sha256": "0625bfc0f9617f6f76099b8a21705c100b3490d09354087b880e997357b98a27",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -913,13 +973,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/go/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 50898,
-   "sha256": "fd3cec188b4c24fdce1dc797fd1df5897d33247518a102f3c42ef7b2abd70537",
+   "bytes": 50914,
+   "sha256": "46bc2d414f64211a31ccc2b0db40a6e612a460618fb96daaba28640b86adaa29",
    "features": 25,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -928,13 +989,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/go/go.geojson": {
    "kind": "amministrativi",
-   "bytes": 12179,
-   "sha256": "817a8348c7d1a14464e74262d78d311726c46aeb0783e843f7aa37e8e07c89f0",
+   "bytes": 12198,
+   "sha256": "9517a40f6edb21b1fc8820c3ca17ce8f153dc8361d47ce883c27782778e4487e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -943,13 +1005,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/pn/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 135576,
-   "sha256": "996ab94a75126fa877fd06f9a9d4e1986a95858fec5b952fb9bac05846defed4",
+   "bytes": 135592,
+   "sha256": "07615267aa335635f08ac8fcc47cf990f99f64c5de2b3952551ff3d4aa02f2b8",
    "features": 50,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -958,13 +1021,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/pn/pn.geojson": {
    "kind": "amministrativi",
-   "bytes": 18968,
-   "sha256": "d11c2966fbc76339023aaaa0356e4cc578a4e7df0769d8a32a0fc11b71a06d9c",
+   "bytes": 18987,
+   "sha256": "846488669bbcc576c966c6897cd545816022ff357b740ee70f8206e6735e5414",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -973,13 +1037,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 69165,
-   "sha256": "afb70f08016602c7622384aafebd511e55d3431a84cda10e0d33c7e3c5441e62",
+   "bytes": 69184,
+   "sha256": "0e42df3a8bc929176130f40d77cd0c2ab02a77c31993a051a7da503faa996ccb",
    "features": 4,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -988,13 +1053,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ts/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 15127,
-   "sha256": "9d3e6b7c5c4e5080fca1475de23d98bd737527dcf168976f35ad08752e760959",
+   "bytes": 15143,
+   "sha256": "bd3ed3a8154b2cb37e24f3ea2d65f601057aa4ac196ab82185d0047b9b2955bc",
    "features": 6,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1003,13 +1069,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ts/ts.geojson": {
    "kind": "amministrativi",
-   "bytes": 7273,
-   "sha256": "4dc738e871a3dcc006fa047eeebc97306b4d3722a0276178120833c250057371",
+   "bytes": 7292,
+   "sha256": "ae18197abc3f9f42708f4e40f19bbb058c80568bc97d404e8efe74b31e6f778b",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1018,13 +1085,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ud/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 301871,
-   "sha256": "afd38fd7c252c55d023d6e7bb1012c827968ec93f36d8f60afd51080a2c8c0ed",
+   "bytes": 301887,
+   "sha256": "8ef55427522fc431db01d163a06d6041f7581beda0e6777370356ed33d9a91cc",
    "features": 134,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1033,13 +1101,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ud/ud.geojson": {
    "kind": "amministrativi",
-   "bytes": 31546,
-   "sha256": "873276a3a0ad25ccd6637c2f19d1488c4e6a3d090415b73a9617048c92557934",
+   "bytes": 31565,
+   "sha256": "b5902503a673dca800335c0690b9e1604e95b57d807553743c04b71335afafc4",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1048,13 +1117,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/lazio.geojson": {
    "kind": "amministrativi",
-   "bytes": 74891,
-   "sha256": "513c53c877af6e89f22c15c58d9eea13cc1a5dfb8499826228e6a0106797fc9f",
+   "bytes": 74908,
+   "sha256": "e5407ab207b6786e76ab05e488b73bed413bb3b872a01f5a3675842b497f1c37",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1063,13 +1133,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/fr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 215951,
-   "sha256": "8fec5863b57844459a6dcd3885a2f7ee8dee50d39e8fd93359960f9da9ca9538",
+   "bytes": 215967,
+   "sha256": "96caffb52f1e895b8a97ac615a14d3f935e4119167a6903e1ddc94531c73e29e",
    "features": 91,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1078,13 +1149,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/fr/fr.geojson": {
    "kind": "amministrativi",
-   "bytes": 22875,
-   "sha256": "359338fee92a2d80126c7129b4da15aaf1d6edd6cf5bdcaee5ac1bf3da427276",
+   "bytes": 22894,
+   "sha256": "8d58a33c0a22b06bfdc0188294b8b531233747e1f3a72c61e0d59bf2d2905adb",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1093,13 +1165,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/lt/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 97981,
-   "sha256": "56de0e57a3748fd86e4f4e856892bb94dace816435ceb4efa37848907244584d",
+   "bytes": 97997,
+   "sha256": "878a59538ad761379da2591db6f0e90ae8a0fc9ebf66e806d939d55af56c0b09",
    "features": 33,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1108,13 +1181,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/lt/lt.geojson": {
    "kind": "amministrativi",
-   "bytes": 32544,
-   "sha256": "d52d029c422760231e621f90d9db894b87ecd83a399d42d50e6bc45e7bde2c57",
+   "bytes": 32563,
+   "sha256": "969d5a8891db0ce9c6d96ea9c7a5a85d9d8b3f1afb8ef0aba35452906b4b3344",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1123,13 +1197,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 150037,
-   "sha256": "10c7dfbecaf32609ac0edc55ea0a5be24fe2acaa373d8418bb526cae68773817",
+   "bytes": 150056,
+   "sha256": "c628f7222a2930963cbc88ccf9d232158e63f79d5c90a0f136b5046cb9526de5",
    "features": 5,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1138,13 +1213,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/ri/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 174317,
-   "sha256": "111adcff39f13b4be142c70fd912af7388fc5e98de7aee4f22d0fffef2ad04a4",
+   "bytes": 174333,
+   "sha256": "e29056b791a0ac07a372fdc0be82e6339451ad63fc05676bbc7c2c51446de0c2",
    "features": 73,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1153,13 +1229,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/ri/ri.geojson": {
    "kind": "amministrativi",
-   "bytes": 26475,
-   "sha256": "eaa1beee214566f547feedce9ca4e4b3981ae5d2bce8035617dbc69fb4cd57e6",
+   "bytes": 26494,
+   "sha256": "fe3eb543337c7ae68c150fe9e1c4935154d2ab05ada256d26c9ae0d99eced755",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1168,13 +1245,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 312908,
-   "sha256": "9f8d2c9c962a796df03f1c0c9b29066d985e761e1494e0e3002bb0e9f629728f",
+   "bytes": 312924,
+   "sha256": "928886264422f25fde900fc5195e0744811b664d061e204aaee14daa6a09e78a",
    "features": 121,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1183,7 +1261,8 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/municipi/municipi.geojson": {
@@ -1197,7 +1276,8 @@
     "name": "Municipi",
     "group": "Confini amministrativi",
     "color": "#7a1f3d",
-    "source": "OpenStreetMap contributors"
+    "source": "OpenStreetMap contributors",
+    "item": "Municipio"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/quartieri/quartieri.geojson": {
@@ -1211,13 +1291,14 @@
     "name": "Quartieri",
     "group": "Confini amministrativi",
     "color": "#c0392b",
-    "source": "Roma Capitale, GeoRoma geoportal"
+    "source": "Roma Capitale, GeoRoma geoportal",
+    "item": "Quartiere"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/roma.geojson": {
    "kind": "amministrativi",
-   "bytes": 25078,
-   "sha256": "5f500f10da069078e72f04886f6ea95a98618dccd74e95ea3fa8d6a295b9b6fe",
+   "bytes": 25094,
+   "sha256": "d4ba3e18641e397eff0f36cb72f1bb7a0207657eade78edf85bd92fa3420982d",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1226,7 +1307,8 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/zone-urbanistiche/zone-urbanistiche.geojson": {
@@ -1237,13 +1319,14 @@
    "geometry": "area",
    "license": "unknown",
    "meta": {
-    "group": "Confini amministrativi"
+    "group": "Confini amministrativi",
+    "item": "Zona urbanistica"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/rm.geojson": {
    "kind": "amministrativi",
-   "bytes": 38834,
-   "sha256": "d0ca6b10f5ee40d0e7e9f6f558554955c3dad432068a741b9b69db0185297deb",
+   "bytes": 38853,
+   "sha256": "28fe4c9addf66ab506522c33bfe34685961bd01c03c85e75bb7ced3fd20451a9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1252,13 +1335,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/vt/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 172762,
-   "sha256": "8893a263d123344962b6c43832c0fd0d698964f0bccf6c5cf3043bced88fb34e",
+   "bytes": 172778,
+   "sha256": "7f451f67cff4e1fc99f3c4f439ba21dc52e7dd40e7f765e1445c636af53ece68",
    "features": 60,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1267,13 +1351,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/vt/vt.geojson": {
    "kind": "amministrativi",
-   "bytes": 30394,
-   "sha256": "f39e73724f78a450151131b500f786356d0f8f212ebeec96e059f86354846a33",
+   "bytes": 30413,
+   "sha256": "f4988545f30971f43f81948aabd4dcdbdaea40610ab467a01e15e8dc59851e4e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1282,13 +1367,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/liguria.geojson": {
    "kind": "amministrativi",
-   "bytes": 64741,
-   "sha256": "1915089a93fc57ad08d8cba72e282cd8b5ef7001dc96a23df1806ee7e00698dd",
+   "bytes": 64758,
+   "sha256": "61d2d66bf310ab476983ea4afc30015152dde238d34f24fb039bb2654f90f6fa",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1297,13 +1383,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/ge/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 150117,
-   "sha256": "61498063566c4a4c9b376a4d6d284b0801153cb74577b715bb9fb7a66abd3466",
+   "bytes": 150133,
+   "sha256": "554aaefd79d35b159306d81aa9fb47ec8e41b127f87e0af747dec7330ee7acc6",
    "features": 67,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1312,13 +1399,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/ge/ge.geojson": {
    "kind": "amministrativi",
-   "bytes": 29001,
-   "sha256": "833010b78f302a6c2ab630df876e78d2bfb0b435508540da71b0cd692d1e1011",
+   "bytes": 29020,
+   "sha256": "84df0d02ec9850b9f56b51ccf9944105871c3829965bbb310811e1b26b25b0ef",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1327,13 +1415,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/im/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 123824,
-   "sha256": "5aa2ae845285b30412cda70ee52a0d93a7bfc124810c1e2c4f35fbbe2f80900d",
+   "bytes": 123840,
+   "sha256": "4077ffd7b9187131460fe170c04c4b76270d575aa2d70ad3f02d087982697e15",
    "features": 66,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1342,13 +1431,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/im/im.geojson": {
    "kind": "amministrativi",
-   "bytes": 12680,
-   "sha256": "75872aa895a4416aad48d8db60e35715d94817ca91eb8aeb2edeecda753ed305",
+   "bytes": 12699,
+   "sha256": "47c1cebc847df84f65270fd28f180ec37de9a69b15519cbec92898c5a74548b7",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1357,13 +1447,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 78172,
-   "sha256": "fdc357f32cd41b4966dfee3ce5d14d349c19c7ccaf4b811e9f9b84fd9ead370e",
+   "bytes": 78191,
+   "sha256": "7db4d16eda97536c2b0102f163a85de12587c09b195f66424913cd923c076bb7",
    "features": 4,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1372,13 +1463,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sp/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 73001,
-   "sha256": "492f86a88deaac5cbc610f5359b55625b38681ba7aad6a6a9bd1f32c523d3248",
+   "bytes": 73017,
+   "sha256": "b9058b1b99b053a304858ec4730a1684dc3aa6cc905ff5152f0e7ad54c64cfc7",
    "features": 32,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1387,13 +1479,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sp/sp.geojson": {
    "kind": "amministrativi",
-   "bytes": 15991,
-   "sha256": "3726d734afe5d2e691c17401c0e6ee41553538d05c09b2ff03fd5b312edae6b1",
+   "bytes": 16010,
+   "sha256": "e3e5cb6b2790a7b1b7312cd639aac91e9395d0379606beba75e68c3614ad1330",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1402,13 +1495,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sv/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 138338,
-   "sha256": "c63a0cf81adbc2596ca426de5fd5ca3e10d1dbfe00f9e2d767068cd108cac17a",
+   "bytes": 138354,
+   "sha256": "80788d47c53e617c7142dede369914d2828a7cd09832d438e6971c0cd15455fb",
    "features": 69,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1417,13 +1511,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sv/sv.geojson": {
    "kind": "amministrativi",
-   "bytes": 21315,
-   "sha256": "1baddd0c4747edeecd06d8e628c297b18fd54f34acb561d98fe3fcdde0aca847",
+   "bytes": 21334,
+   "sha256": "203a789709907589c49da15bde27799215b670b2acd71bd3e06f89ef30c4dbda",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1432,13 +1527,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/lombardia.geojson": {
    "kind": "amministrativi",
-   "bytes": 95785,
-   "sha256": "e02c89a128c39d034071c615e5ffcce0d2a8a627eb9de562f7e95aea9f5015fe",
+   "bytes": 95802,
+   "sha256": "26f0e2bdd9a66570cfbef7f5eaca0306ed16f9fee09c8b9f0c9b3f370b2de68f",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1447,13 +1543,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bg/bg.geojson": {
    "kind": "amministrativi",
-   "bytes": 22552,
-   "sha256": "1b4028effb68a752ee3721981514b6987ece0c6f6500ff4cb037d40625cd507f",
+   "bytes": 22571,
+   "sha256": "8d129601cfcee5e2505c23796727e5a4b75b530fb34501b1b15106fb7bddda81",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1462,13 +1559,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bg/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 372273,
-   "sha256": "1325e9b933ef0ac4ab39a9f28ae766f27c23d72c965c672b396f44d604f2d84d",
+   "bytes": 372289,
+   "sha256": "920b9b642b683782c78138dbc66c2ecd495fc12139b0715e8568c5fb76306112",
    "features": 243,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1477,13 +1575,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bs/bs.geojson": {
    "kind": "amministrativi",
-   "bytes": 29137,
-   "sha256": "8df3ed2c99fec2c7859ee2eed1042f7942eb6782064e7666e62d54e9c08f62d2",
+   "bytes": 29156,
+   "sha256": "b84f47db1a735faa401d387c677979e8367b2c2e94c111a177a6a49f00b1e768",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1492,13 +1591,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bs/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 405690,
-   "sha256": "500554bd12c10fb09a5d84286ffc6434bf4978fdae4b0e1cc022d1721807c0de",
+   "bytes": 405706,
+   "sha256": "a6e05c3e3f709a36445d726b1e423f93ba5093ee1e257872442d8c41be379d55",
    "features": 205,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1507,13 +1607,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/co/co.geojson": {
    "kind": "amministrativi",
-   "bytes": 14718,
-   "sha256": "fc9c89b4bc6db72255447e210794f96cb19a099609149043a20f3800715b66b9",
+   "bytes": 14737,
+   "sha256": "235bcc0aba265f3fe6a09f0c5cda12da23e8c9f96315f145af77fa66d786efda",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1522,13 +1623,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/co/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 201423,
-   "sha256": "90d3eacbbfcb89719c09ba5134524e1023dfede79c2aad5f024de58ce7874723",
+   "bytes": 201439,
+   "sha256": "a658d4ae9cd5dd24787d73ab6634616e3b750de83b4e82a47d20710e744855c2",
    "features": 147,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1537,13 +1639,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/cr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 189107,
-   "sha256": "64d3c4b824c584425bd0bf2fa7218a64725b1a80219cd7bc9d2a46fd8a508271",
+   "bytes": 189123,
+   "sha256": "c4df491f678cb136e841cb8620a298d53a2a8ce84a7b533d8d80a9b97c8a2394",
    "features": 113,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1552,13 +1655,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/cr/cr.geojson": {
    "kind": "amministrativi",
-   "bytes": 27423,
-   "sha256": "977cadef330d19d33ef6651883167d0f2d89b07171896ec73b8d9c086855afc4",
+   "bytes": 27442,
+   "sha256": "b129899695c3a5e5c01b627b4cbfe7af027bd257ab77ed710dc53c24c12f7bf6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1567,13 +1671,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lc/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 114249,
-   "sha256": "45354037fd243b3311642bf8416e64f1c3d02de0b66ad1bcb0d2d48dba5e73ca",
+   "bytes": 114265,
+   "sha256": "511ce26a5d0bf341b99259927c8b6019f1a3f04a0f4616c4846127517e2ba26a",
    "features": 84,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1582,13 +1687,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lc/lc.geojson": {
    "kind": "amministrativi",
-   "bytes": 12145,
-   "sha256": "d3c9dfd3d538ee7d03cc96280ffad1664f6b10f19af176a4a85d1482747542bb",
+   "bytes": 12164,
+   "sha256": "637fa50152abe19cccfa6069377aa92a79635258a658f99be0eb49d645ee9481",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1597,13 +1703,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lo/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 107163,
-   "sha256": "138279504295b46ce1d19917375e11abd0145dfa6308554c09289dd03fa03a4f",
+   "bytes": 107179,
+   "sha256": "5570a57c77d4ca6632129717aece60b61488252b41267ed94fe672e722cde03a",
    "features": 60,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1612,13 +1719,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lo/lo.geojson": {
    "kind": "amministrativi",
-   "bytes": 20686,
-   "sha256": "32a97bc3a6a726320d432b0eb552208308520b4e215b0f83b2e255b009f3ff0c",
+   "bytes": 20705,
+   "sha256": "876dc11d51c9d297fc29bdc71ca3032a9d74246caeab698c596586abe2a599e1",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1627,13 +1735,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mb/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 65548,
-   "sha256": "2325b0876e6dd7d384c5478385ad626204b79ec89f00754f8c3a540f263d90b0",
+   "bytes": 65564,
+   "sha256": "9833337036e7b8a55bf5529a8ba8995f1a50277a77cae6609040afda19a48784",
    "features": 55,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1642,13 +1751,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mb/mb.geojson": {
    "kind": "amministrativi",
-   "bytes": 6623,
-   "sha256": "5f1e47002529a2fa4db9b612e9880b75d39205a8f13dd1fce048fc948fe00a9e",
+   "bytes": 6642,
+   "sha256": "614835fde73a56fb1b9ebea345f6b4d4a9b6f4ad781aad2e0191b4fe78c800af",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1657,13 +1767,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mi/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 196565,
-   "sha256": "7cf2c171f965034df474670188801a0284a7229cd4e5792833d4c8de5b8dff35",
+   "bytes": 196581,
+   "sha256": "8c71e3a49111af93bb1594f4b5a181e41033897cd801627c2535412beacf434b",
    "features": 133,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1672,13 +1783,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mi/mi.geojson": {
    "kind": "amministrativi",
-   "bytes": 18380,
-   "sha256": "45f3c6c057a67053022889e751583d749c8d6a012aa7b549dab894d629c49927",
+   "bytes": 18399,
+   "sha256": "3f216631bc752bc3df9654abbd458c7419658cce0e07a9995a3fd7e1a49819cf",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1687,13 +1799,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mn/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 161778,
-   "sha256": "a73c4203bf90bd4521dc3beb82757329119b3aa629e42da93193d1358abf1129",
+   "bytes": 161794,
+   "sha256": "fdab52d0f7b941ccc4184b6ad8112df0c104d16c4ab5d24b0f7a84024f4a8e0c",
    "features": 64,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1702,13 +1815,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mn/mn.geojson": {
    "kind": "amministrativi",
-   "bytes": 26957,
-   "sha256": "84f00efc9b95c24b24d1ee6cb1d1382491958844a993b0b087e3b69a141f84e0",
+   "bytes": 26976,
+   "sha256": "2f61f693a4905b953a00533a7f5471f346fb7f169d70b8fc39947cc16a792bd7",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1717,13 +1831,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 249391,
-   "sha256": "5cc7ac9bd43e6f5408a036f6c963a2bae063708746577734cb54be580d8d2cb4",
+   "bytes": 249410,
+   "sha256": "0b208af2a5eb3584da6420edbb7afc4b895398cce58b632d54405744e9ddac60",
    "features": 12,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1732,13 +1847,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/pv/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 331363,
-   "sha256": "934bf900f345f80fc42223cee0a8a26fcb185db09e5e9cf8603bbf31585e1a70",
+   "bytes": 331379,
+   "sha256": "73874d68b78f4f1f3b18839eaea49c5ed1ac09fd04805b55df62a98b28022e56",
    "features": 185,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1747,13 +1863,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/pv/pv.geojson": {
    "kind": "amministrativi",
-   "bytes": 32156,
-   "sha256": "310f9bbefe0c8015fad79482c73ab99a87aff44b0190281e27498ab9475c85c3",
+   "bytes": 32175,
+   "sha256": "783bea0c94f45a2ff5b18d66cab00a404f00757642a6bf8e022f84bb25a5f8ef",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1762,13 +1879,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/so/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 162562,
-   "sha256": "d44c5df61696ef5aef5c39914bec5d39e521346245b5e1f2d7387674264d615c",
+   "bytes": 162578,
+   "sha256": "5317082a3db1057eafdf99611f2af8276dd97c1cf370f8435534f8dfc9c5eac9",
    "features": 77,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1777,13 +1895,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/so/so.geojson": {
    "kind": "amministrativi",
-   "bytes": 25756,
-   "sha256": "d7b3a6fc5704cb2b49a8785bc68bb063fc183f287432ca2a0053d149ef01df96",
+   "bytes": 25775,
+   "sha256": "005a2eeda34282bff0be2da75c3c7894f145ec16a60d0d3d314d985a2e09bf07",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1792,13 +1911,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/va/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 177740,
-   "sha256": "be9b0b7ea8002ae36ab5b3a7a8739656f58e582e6de309795d7ce6641f4a8832",
+   "bytes": 177756,
+   "sha256": "180782b569db314d911cd7647d1a6968627f4da92d266cc5da1847d407197332",
    "features": 136,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1807,13 +1927,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/va/va.geojson": {
    "kind": "amministrativi",
-   "bytes": 15849,
-   "sha256": "4d32f4e77f103d41eacf2d95ed2d645849b9697ad4be95d9332ef403889c9438",
+   "bytes": 15868,
+   "sha256": "0c129abda5fc491abb0f0cd39dda6d78cdbd858cf31becc441263e219e67eb18",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1822,13 +1943,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/marche/marche.geojson": {
    "kind": "amministrativi",
-   "bytes": 42294,
-   "sha256": "7f32395b9207c1280ebbcd99c598b9d9da19225a6e9db0c0efcaba1879959e6c",
+   "bytes": 42311,
+   "sha256": "636dce0ff65fe958bf5b225a71796afd886ef10b7d164da7f88c01628120473e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1837,13 +1959,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/an/an.geojson": {
    "kind": "amministrativi",
-   "bytes": 20806,
-   "sha256": "68b03f6dc35eea5ec20a3d4e0f24f72cb8133f917848c54e55fa8173a548a821",
+   "bytes": 20825,
+   "sha256": "d1a4211e061bd1e3d3cfceb7d5174d7a988690bfa586b7ba7db565050bfb8caa",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1852,13 +1975,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/an/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 121015,
-   "sha256": "057c3c027d5dbd19196e4dc5a6ea86a3f5c96d67b8af4da465fbf76fce57f164",
+   "bytes": 121031,
+   "sha256": "d3e1a279c05dd0e5a36f54ed2e479ffd1651c6218252d0fe256bed86060cf3ca",
    "features": 47,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1867,13 +1991,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/ap/ap.geojson": {
    "kind": "amministrativi",
-   "bytes": 16316,
-   "sha256": "3de55300b96b5711537a7ff60c8ffba7f19596c89745f4be581924f3af810036",
+   "bytes": 16335,
+   "sha256": "d96715b11a100cd47d533c607b1e9b70137fbaed939e061052e7e2cc18db0d0a",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1882,13 +2007,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/ap/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 82033,
-   "sha256": "1b5bfb765b80dc4cc1f551be84178f7f2824fab296c7f97467e70aeb20284ee2",
+   "bytes": 82049,
+   "sha256": "176de2f0d45706e4c7970da2d0f684984825669d90ddfa9f67360518a0a437a0",
    "features": 33,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1897,13 +2023,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/fm/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 79172,
-   "sha256": "e015a24a931e53cd1731906e4472ecca89d90fd21311cefe9b62add17c7cfaee",
+   "bytes": 79188,
+   "sha256": "52f63b520e78890d62db4746d320964f9290e4469631e1b3c7edd9561c5edd06",
    "features": 40,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1912,13 +2039,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/fm/fm.geojson": {
    "kind": "amministrativi",
-   "bytes": 14799,
-   "sha256": "bce6fadb9a452a74810a8a9d56fde652e41a6b1fe009b5170d19f7f2bb94282d",
+   "bytes": 14818,
+   "sha256": "76a899f0d8ee6cee44a111539dc267686b0d60246f62f8d5cf796e205fe5c3f6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1927,13 +2055,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/mc/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 152098,
-   "sha256": "1d4da713bb3bb0f4364eafea726147582c988d3a076da7bc10db6ecbdc6e1bbe",
+   "bytes": 152114,
+   "sha256": "52fc4ae82ef5ee2a09f367150134ddee77cafca044f85148c204169128b934aa",
    "features": 55,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1942,13 +2071,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/mc/mc.geojson": {
    "kind": "amministrativi",
-   "bytes": 22413,
-   "sha256": "6f890a92ae61f11d26959694bfec8213708ec629ed172ef1995e095016a50139",
+   "bytes": 22432,
+   "sha256": "59a35cc979c6ab46ec109465389f34b3a85ca4a318824fd9b2c1da09811db3de",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1957,13 +2087,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 95217,
-   "sha256": "d1bceb54ad84221f43fefd761fa7f77daaf2bb40b1b56791a75505f389cc8b69",
+   "bytes": 95236,
+   "sha256": "55aecc18c2d63869e0bd824e089efd3408d98aac45e2f946799162310664241f",
    "features": 5,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1972,13 +2103,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/pu/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 154420,
-   "sha256": "087a5c67634054239172cd28aaf628708d1e5a54cd03667850a2916c99a19842",
+   "bytes": 154436,
+   "sha256": "271c2e2b878cac592b648ae0b4c327706c662bac04e7c5053a27ba29842e8e33",
    "features": 50,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -1987,13 +2119,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/pu/pu.geojson": {
    "kind": "amministrativi",
-   "bytes": 21983,
-   "sha256": "aa7f14d6d8f037c6e8142958a7c011c3c3b571041627a29b1541e2994cc59920",
+   "bytes": 22002,
+   "sha256": "7d9245beb5ac6171c4956f3d3b7dfd20703e436ec8ee8ce8cc88f9d7b63d2512",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2002,13 +2135,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/molise/molise.geojson": {
    "kind": "amministrativi",
-   "bytes": 37830,
-   "sha256": "66fb7644c3089c6742c6d71345e27ff813aff1a11a3012b5bcb9517a71598221",
+   "bytes": 37847,
+   "sha256": "1e5df37e7e9eeec67829e318225c28ccec373bff4ea4f8b00dc32a3a07bca8de",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2017,13 +2151,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/cb/cb.geojson": {
    "kind": "amministrativi",
-   "bytes": 25807,
-   "sha256": "d7026bc2669e01839502d03f4c0e15317b84a9360a9cce058ac08567e9b43797",
+   "bytes": 25826,
+   "sha256": "0b45ef43faba5dccdf3951f72768d50c38a484b71decac5b856b5e161b377df6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2032,13 +2167,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/cb/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 214265,
-   "sha256": "7fedbe581873705fa392664c5375870511ae03464fdc7abb6a18b0ed180fe85c",
+   "bytes": 214281,
+   "sha256": "5e74bbc1921ed0692428e138186f8b49d13bf56a737449b1462ce13c08f504e0",
    "features": 84,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2047,13 +2183,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/is/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 138662,
-   "sha256": "225a94661ed94c3052e3e5a6176071a65a327a9fc69a66d69dfcf9d688674c1d",
+   "bytes": 138678,
+   "sha256": "f5867ebdfccd8fb3ee49c4f570d1f67a3f97bbdac5999bf4629efe31f2687a8b",
    "features": 52,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2062,13 +2199,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/is/is.geojson": {
    "kind": "amministrativi",
-   "bytes": 21030,
-   "sha256": "1f2410f453a23027b000b4442cac9356ac2b74d849ce6fede17bd38a54c196bd",
+   "bytes": 21049,
+   "sha256": "04b03b22ef08d35376757007bcc8178d45c026af0ad2512b39e35722c96c8bf4",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2077,13 +2215,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 46562,
-   "sha256": "86289000347aa3389ed6a3a78f30c60450c02a6210e4cb437e637d3aa7dc857b",
+   "bytes": 46581,
+   "sha256": "5d4631d49e6945fc9e9396e3638d719f80ed2efa0e07532328f862158c902956",
    "features": 2,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2092,13 +2231,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/piemonte.geojson": {
    "kind": "amministrativi",
-   "bytes": 82108,
-   "sha256": "7aeed3b339be25c6bd900f4ea637441f642cd0a57d5bc210b41d618c7fdb0db6",
+   "bytes": 82125,
+   "sha256": "d900a39aad38043ba06303b072f2483cae2a327c73fee3e066c8f0a8db6345c6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2107,13 +2247,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/al/al.geojson": {
    "kind": "amministrativi",
-   "bytes": 36205,
-   "sha256": "f989e1dfabc45b1875d4fc73635da649de404626f2c8b57fb052bc020ae46446",
+   "bytes": 36224,
+   "sha256": "53fdf8f89ff2229c33a76523efe7facddeb8f3671bb0cd05378d02d1b621cd63",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2122,13 +2263,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/al/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 396495,
-   "sha256": "7fd0a631b20ce55f8e7e356584a45b359df3eab7cdb35edacf43bef85b6e6629",
+   "bytes": 396511,
+   "sha256": "b5d3777d755a5722480df2ce998877adeaafaf3b6d7325ac21765b0c9b75c5b9",
    "features": 187,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2137,13 +2279,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/at/at.geojson": {
    "kind": "amministrativi",
-   "bytes": 23756,
-   "sha256": "f6b40e343aae04c9a9a69d27ba6762df5e136ff818df6b348cf3b035a1bb92f9",
+   "bytes": 23775,
+   "sha256": "cb248b2aab3c1284d6ed8fa2b172e584f57e5d2670e926b999e5a85e4692181c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2152,13 +2295,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/at/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 179788,
-   "sha256": "56c095f29175d5830021bc48056f80a1455e9daf91d6a06a1a97e5c95fd39cd4",
+   "bytes": 179804,
+   "sha256": "44a67740cba254a494124d07edf99f1ffd132c687e5c939ab47d861dd112d72c",
    "features": 117,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2167,13 +2311,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/bi/bi.geojson": {
    "kind": "amministrativi",
-   "bytes": 10907,
-   "sha256": "e2d329d4edddb7625b4f131e4760cb989dca374a735132174de9d412d07b1e53",
+   "bytes": 10926,
+   "sha256": "ea10e230d712c43cd50d78333f8000a899897abc00a6302c46b1161cd90eae67",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2182,13 +2327,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/bi/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 134244,
-   "sha256": "08cc17787eb180b61cffdf92e60bc179ed77624da834bbe331de8e529fee2762",
+   "bytes": 134260,
+   "sha256": "2ec1df3224c0e4af046f2e0cee9b6e770dd10853789fcd54622447fef0152fa0",
    "features": 74,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2197,13 +2343,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/cn/cn.geojson": {
    "kind": "amministrativi",
-   "bytes": 36674,
-   "sha256": "d060375dbfe22ba3106f18d5d6f82d1177d79f42a777377d7613c22c8ad2c9b7",
+   "bytes": 36693,
+   "sha256": "68228641c1f9da2b87ca2611873305581985f6782af9355a3680b67ee589fdd3",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2212,13 +2359,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/cn/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 506607,
-   "sha256": "4717bc68cc63bec1777d41578d87ca0cbd51a653b9aa5b9080734232a60a2a02",
+   "bytes": 506623,
+   "sha256": "860bf6524edd222c41b36f19ac3a7a1badf0a88e5309e12ab927f97c0348a03a",
    "features": 247,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2227,13 +2375,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/no/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 137881,
-   "sha256": "5ef8d124c549e8345f130f2094895c90976d398f9e92a473f7ddb2387ca5c57b",
+   "bytes": 137897,
+   "sha256": "335607b3d22ce8ca59a008b0846e3fb8673a5644baae5b63d7ce29f624f6c11a",
    "features": 87,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2242,13 +2391,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/no/no.geojson": {
    "kind": "amministrativi",
-   "bytes": 18748,
-   "sha256": "a611d6e61d68b7fd0b41c4820a1453be6329eb6b6c3fad5a44028a525d82cec5",
+   "bytes": 18767,
+   "sha256": "468ff2d4246ce41c7a4d57a49c89a8eee133df40507bb3b710da042a28c0b0d6",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2257,13 +2407,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 211840,
-   "sha256": "876bc8114f43c224366f9b5276de7fa95cb3ed05cef33bd8037da973e08cab68",
+   "bytes": 211859,
+   "sha256": "fddd4769a6f474b1f124435b27153306a6279715043aebc4d1fa7559c155002f",
    "features": 8,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2272,13 +2423,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/to/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 603632,
-   "sha256": "9f186283ae47cd86fce3f30a24e42b78b776c49ce2e943f440ea22bab123a1ce",
+   "bytes": 603648,
+   "sha256": "44ff9f3abf0d7b24a668efc4ebf34ea317f71b1566292744c24d90b842809e4f",
    "features": 312,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2287,13 +2439,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/to/to.geojson": {
    "kind": "amministrativi",
-   "bytes": 38205,
-   "sha256": "9c7b6e6bafcd11b4066927bd6e6d19f6002a795e0c8800cbf4f9c47c1222873e",
+   "bytes": 38224,
+   "sha256": "5d339d0731135fcdd65f7893b23c977317961d15b542656353a400866d38f7ed",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2302,13 +2455,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vb/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 172264,
-   "sha256": "c7cac4355a6008a3d674b7cefc717f9c40f98e791701a47194591ace7e728670",
+   "bytes": 172280,
+   "sha256": "11db064263d404f8e86692721278e44d6b588e748e79c0f260a6388b2a8a754c",
    "features": 74,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2317,13 +2471,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vb/vb.geojson": {
    "kind": "amministrativi",
-   "bytes": 17805,
-   "sha256": "05ea3291713443fcc2071fa3e03f7835aef570eff15308fd20c02a452c5075d6",
+   "bytes": 17824,
+   "sha256": "dc4f0eee9a87fd03f96a292a2f48c6a356b0806ca0824a4a388c4343e9f9f04a",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2332,13 +2487,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vc/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 177363,
-   "sha256": "b3bbc0b68f1682941111cb8d804eaa16491f49978b42257da5ba619292881b10",
+   "bytes": 177379,
+   "sha256": "74b3937856ca0d835f17f2bbfd3b96b8adc753ed4c0c9d0eae7de76b61deaec2",
    "features": 82,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2347,13 +2503,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vc/vc.geojson": {
    "kind": "amministrativi",
-   "bytes": 31452,
-   "sha256": "6fda27b3f23dcb713d590a6ee594e31169711b8251ee96c3bf966d4e767b4ec7",
+   "bytes": 31471,
+   "sha256": "d76fcda6cc9874bbb41ba2c803e7d802ec6b37568568082bceafbe29602fcfc4",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2362,13 +2519,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ba/ba.geojson": {
    "kind": "amministrativi",
-   "bytes": 22046,
-   "sha256": "a3125828f4dd56d6633be485dfb34914ecab5efd0f8abef7185fdbc8cdf79fad",
+   "bytes": 22065,
+   "sha256": "ee7ae0ef265cd8a76a764e6419bdc5cf9deab14ff05314680ff329e08ebac5a9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2377,13 +2535,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ba/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 138623,
-   "sha256": "d584849ecb410d12352a56fe160099e4c7073d0715f0f317d80590fe78c4b5f3",
+   "bytes": 138639,
+   "sha256": "b5bfd22e6dfe9fc576dc961d195e543e7dc9cc9f1486b0555e5aff0155327351",
    "features": 41,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2392,13 +2551,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/br/br.geojson": {
    "kind": "amministrativi",
-   "bytes": 21246,
-   "sha256": "8601fc09dd4f674a01c25a0d9089b9e4880a003fbf6e6b76ef72bcf562c0afb8",
+   "bytes": 21265,
+   "sha256": "f660f1f98a71172163c99e42d79e0bef75568d5634883208fe757c3c4d1dff1e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2407,13 +2567,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/br/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 80272,
-   "sha256": "bb1288d602678221ed5f24572ca9f0553754392ebe1555820f6fdc3823395c47",
+   "bytes": 80288,
+   "sha256": "46d8e17fbece586cddd32153fade8f17ed2883dd8cefcbd3b483c0496b7d5f96",
    "features": 20,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2422,13 +2583,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/bt/bt.geojson": {
    "kind": "amministrativi",
-   "bytes": 12894,
-   "sha256": "9a86b545fae804a61cba59bcc689dd9ab18e213f8d58c4a4dce68ea127658dff",
+   "bytes": 12913,
+   "sha256": "eb655a59272eecad16b907e717097a17917d9771a093433e9b1098bbb5235a7c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2437,13 +2599,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/bt/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 42016,
-   "sha256": "c65b6ea992180a94b3db12824d65242de2c1880fa3bcca70db4d2007d50264bb",
+   "bytes": 42032,
+   "sha256": "b5abcbca8b453b450d646b7e708b3a40abbd8abf95adc108a39e1136a9b660c0",
    "features": 10,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2452,13 +2615,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/fg/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 246653,
-   "sha256": "4509d25a44731ca7f26f2ca6bf51d6c3173f67bbff7b5b69f6775c86736a283d",
+   "bytes": 246669,
+   "sha256": "842c94090c81e4bce18b4a21239ad7adc7785beeedc95cc014fd22a76041e24a",
    "features": 61,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2467,13 +2631,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/fg/fg.geojson": {
    "kind": "amministrativi",
-   "bytes": 33988,
-   "sha256": "ef310d93f6bc3ac4ad40f41ce412f70e9a411f5618efcc089366d92ad937b2d9",
+   "bytes": 34007,
+   "sha256": "3bd1c43746e9e9997c7b804ca08beaa19f0377a0a8e1e0415874e4652cf163bd",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2482,13 +2647,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/le/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 227875,
-   "sha256": "6e6503b28c8189f5e8a4331487a663dd8012f244f61bb504b95c8ad8d71c6995",
+   "bytes": 227891,
+   "sha256": "ab07f7b8271bcd16163236102ed93244c32a3e04d599a4e5ff4d5214e25aff80",
    "features": 96,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2497,13 +2663,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/le/le.geojson": {
    "kind": "amministrativi",
-   "bytes": 24421,
-   "sha256": "85172e26807cc9a9cf11c344e6e81d09d9b459e50f002cc260f440792e5ea964",
+   "bytes": 24440,
+   "sha256": "573099ccd5dbde6c32628b72252304ecefcf97c8d4fcc954b146a4a0aca19a09",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2512,13 +2679,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 137816,
-   "sha256": "09ea3b079ddeb6eb634230ec838db3a0e7dcc1503ea57352934aba3aab724bc7",
+   "bytes": 137835,
+   "sha256": "6394568defc3447395eb2aca570c0c66ed0009344eb69b398cc2bc63d1882e60",
    "features": 6,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2527,13 +2695,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ta/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 114406,
-   "sha256": "91fd4b26b3fca8dd675964b272426e39956cc94b7470e57d99688c240844c189",
+   "bytes": 114422,
+   "sha256": "2e63e89d1c7da949f0c7eda36e2062722db43f9f6945f35fb7643a5c3b500b43",
    "features": 29,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2542,13 +2711,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ta/ta.geojson": {
    "kind": "amministrativi",
-   "bytes": 24590,
-   "sha256": "9d15c844f9ff5ad158be62727f43529e4aedcae40a2b375fea6d83da503f9451",
+   "bytes": 24609,
+   "sha256": "f2133a1cf553951777559e828fc1adb4d04de18cb2ff57051cf09c9667f500b1",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2557,13 +2727,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/puglia.geojson": {
    "kind": "amministrativi",
-   "bytes": 85564,
-   "sha256": "20ab2afd6f38b19309be5bbee91da8dfc77a86a8cd943be4a91a78be6a7dbc3f",
+   "bytes": 85581,
+   "sha256": "b2d1ac29b22508be02df87362859958fbcba5056290191939650231c9e2e4e76",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2572,13 +2743,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/regioni.geojson": {
    "kind": "amministrativi",
-   "bytes": 1386651,
-   "sha256": "db245ffeb133cbeff8d29a16d631be6454a88df3a852bb827be26917dd9f9f3a",
+   "bytes": 1386668,
+   "sha256": "892e52e85d7329551604216eba1dff664395ab308d3f16294d8d455500be3d07",
    "features": 20,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2587,13 +2759,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ca/ca.geojson": {
    "kind": "amministrativi",
-   "bytes": 32553,
-   "sha256": "afa4ee6f214abd452d7c335a7ad0ee249744ded231ec50a353a70e8e1ca746bb",
+   "bytes": 32572,
+   "sha256": "3f98fc81b3240b2f45b9611214f817aee474ebf1d4aed285f2b6a31f880910d9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2602,13 +2775,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ca/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 205782,
-   "sha256": "fa1fcf6505b80a33244d2289427354edb949be222ec02364737eff730e62e076",
+   "bytes": 205798,
+   "sha256": "d97412a50a9da22f341378750517f0ae46866b9187a26099e41271bfd58e5d2b",
    "features": 70,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2617,13 +2791,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ci/ci.geojson": {
    "kind": "amministrativi",
-   "bytes": 28759,
-   "sha256": "3d0b12b5d00beb54427736ea4535eb1153b24029e3a95264ea15e8bd62a15acf",
+   "bytes": 28778,
+   "sha256": "c892324e669ec0918a61e3fb52f68c2376e0884a204c8e085b8bd9cecad27c76",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2632,13 +2807,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ci/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 80929,
-   "sha256": "7545562734e035ac2f1950255c8ba9107aef5f5d4950f71eed3d9ea19086aeea",
+   "bytes": 80945,
+   "sha256": "d26984089a8b5dce1ef48e913ce8f3cc22ef9be139bc960d7f1c06af6fe5ac76",
    "features": 24,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2647,13 +2823,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/nu/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 152437,
-   "sha256": "1f8645479aadd43ad962eb1296d730f2a88ee395943a37acd24201fc71b95309",
+   "bytes": 152453,
+   "sha256": "72059d385c07341ae4c23f1606c437f12f5ee9f61fc26164e04c9142d4872d8f",
    "features": 53,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2662,13 +2839,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/nu/nu.geojson": {
    "kind": "amministrativi",
-   "bytes": 27571,
-   "sha256": "f5de68ccf8dc1e5c13beb06097787d47e933a385253d38109673500a19a28b4c",
+   "bytes": 27590,
+   "sha256": "e7984547bedb5f2385fea7c402df6333023c7d0387aa5b1d69a3dfe7b9fc6dd9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2677,13 +2855,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/og/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 76231,
-   "sha256": "6aea2d2b2cfd23ecb00254b574ba9e33da92db0f300ab8e508bb887ccd76e17f",
+   "bytes": 76247,
+   "sha256": "de6cdd1f8568d963951701dda25daec6a11fdc4cad91d9df62c5f23cf617ead3",
    "features": 23,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2692,13 +2871,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/og/og.geojson": {
    "kind": "amministrativi",
-   "bytes": 14782,
-   "sha256": "55b5615c6dd929cdd4d2c88b0e94a2e4b124ae3e7fea9a6f186f616af9e70c98",
+   "bytes": 14801,
+   "sha256": "5a0a89564894cf96aba7158a65117762e15c0e844779d40e90b45e27dc339cb9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2707,13 +2887,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/or/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 189866,
-   "sha256": "d56dcda91a030961f8c78a0989cc554f2230f6b3911fe055cd91c452415c474e",
+   "bytes": 189882,
+   "sha256": "9c39d4316f59cb59a220709baa37d38906d0d66253e07775fd6e66d298850f1a",
    "features": 87,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2722,13 +2903,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/or/or.geojson": {
    "kind": "amministrativi",
-   "bytes": 26096,
-   "sha256": "72900fc625237cb5c9a50236fd7fa4930d24ab454c8717def28e2d730cb41027",
+   "bytes": 26115,
+   "sha256": "de6e3f2bfa20d9461f52195f3325b4c8b41a352602d54745e0cb102eef6b99b8",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2737,13 +2919,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ot/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 136689,
-   "sha256": "725ee57500b93e24dadb29da6bf95ca3fcb7d5af1e1d6907dda4a15551918994",
+   "bytes": 136705,
+   "sha256": "4a97443b0fab9c033f25b0c4790d7dea44d6929e167e5c40ba49929227d225c9",
    "features": 26,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2752,13 +2935,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ot/ot.geojson": {
    "kind": "amministrativi",
-   "bytes": 72994,
-   "sha256": "f626942ea7928f98f111a08349dbbc40ef1ce324f081412f3f853a48fcacdaf0",
+   "bytes": 73013,
+   "sha256": "0bf2e142ad0f26e603d269878fcf89c61e9c1e4cb7d79225f5043cf77618e403",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2767,13 +2951,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 251182,
-   "sha256": "2a49c7c62bae42c804c4b64e0274d6d2113939bb6eb4b7dfaa1e6bc4c06c30dd",
+   "bytes": 251201,
+   "sha256": "24cdd315f3f8e5ddd63f07411137fb44d06915516b0b3f731812c49769221b56",
    "features": 8,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2782,13 +2967,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ss/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 197021,
-   "sha256": "e51efa120edc56445d15fe8bfd2ac1f10c42e6b471405d69f18af883fb6c7d48",
+   "bytes": 197037,
+   "sha256": "ce68bc868ce4d9c534b39bd5885f9c074392c5128e8050957905160af80c9fa8",
    "features": 66,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2797,13 +2983,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ss/ss.geojson": {
    "kind": "amministrativi",
-   "bytes": 36991,
-   "sha256": "0b5e48dfcd7723ecaca548a07efe4bb077322e04bab6b10ea409759f646f322b",
+   "bytes": 37010,
+   "sha256": "fc25e046fb55fbc72e44e4ebea12e9359b49297c21e27d57bef0006438a5ad74",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2812,13 +2999,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/vs/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 64736,
-   "sha256": "1f24038bd951b60c4fcb2b37553bec3549a5e15d1fd77c26b559ba55e28a987b",
+   "bytes": 64752,
+   "sha256": "2cc4e5119921fc28c1046a12eaa31691a1e09f6b110d32f7c96a34c1be1ae175",
    "features": 28,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2827,13 +3015,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/vs/vs.geojson": {
    "kind": "amministrativi",
-   "bytes": 13376,
-   "sha256": "a8b88fdf7458b86cdddda0ff1add5689eaf334db1171483551db246f3dd37c8b",
+   "bytes": 13395,
+   "sha256": "3450cc0ef8bd54a27d2e86574093113857dc4221351bb5aab1d499749bc8e044",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2842,13 +3031,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/sardegna.geojson": {
    "kind": "amministrativi",
-   "bytes": 145461,
-   "sha256": "f0ef33bb2ee8ab12a0f78ef30d19dc4d52714ecc6aa4f6005d7177c44338661d",
+   "bytes": 145478,
+   "sha256": "72a6d05ad2bc106e98e2330667e1a5fa99d262f1a9291de4e69995cc4a004f02",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2857,13 +3047,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ag/ag.geojson": {
    "kind": "amministrativi",
-   "bytes": 34783,
-   "sha256": "89a441ffdc7bf89ae754fe44116a2252767366a4bc3931d5a4e2b1b8c16dccbb",
+   "bytes": 34802,
+   "sha256": "63f87dfd746613f920588d37b67f0b0eed312cd963231da9ccd630ebfab1af7a",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2872,13 +3063,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ag/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 170967,
-   "sha256": "3d282cc871edf281b97f52de4b5e0239eec5a654fcb96be0e763b89b1444ece2",
+   "bytes": 170983,
+   "sha256": "66e6e9550ab1c26929149f454aaa14efe4e262dc83b81a094152c1f33f49b784",
    "features": 43,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2887,13 +3079,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/cl/cl.geojson": {
    "kind": "amministrativi",
-   "bytes": 27895,
-   "sha256": "4aebd080577649c38fcf68787473cc6bad619754dcb045b77a1b9a7193a195d7",
+   "bytes": 27914,
+   "sha256": "5eb4e5811852c6b77b78a7736d6b612976760f6d9bdb5dc4a17a7dcad2e8ef9c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2902,13 +3095,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/cl/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 87650,
-   "sha256": "132dfb71c90f678bd98902672a1b4f5ce891d6f61d2aa3a575cbb292f3af4911",
+   "bytes": 87666,
+   "sha256": "337fe2732aea00437290a39aec6289fe2515b3b802b3886f0c2cc6c27521dc11",
    "features": 22,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2917,13 +3111,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ct/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 178121,
-   "sha256": "5520df2c2f162b33b5fcf4d94d035627732fa884678605fb7b1bb914927ec67e",
+   "bytes": 178137,
+   "sha256": "72b38bb3c08908b4be36fa5c8aef8c0504e8821271651b7bb03efc7bc132d8e6",
    "features": 58,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2932,13 +3127,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ct/ct.geojson": {
    "kind": "amministrativi",
-   "bytes": 36783,
-   "sha256": "e00d830eecca81a87131d1a84e39e496bb410c1e1f7c84a9c830c319f3a51bb4",
+   "bytes": 36802,
+   "sha256": "95b3ee43e364a11b492044d480cecfac3690942ae314d68d30b22da686bca804",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2947,13 +3143,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/en/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 102022,
-   "sha256": "1eac24ed756d24b11056889149429f1111ec84a9bc605337826a7a33521086cf",
+   "bytes": 102038,
+   "sha256": "5cbed9efabadef21e65b8794d35e01f8ec5e56ce4edc4b93d0ad7e0225e78591",
    "features": 20,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2962,13 +3159,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/en/en.geojson": {
    "kind": "amministrativi",
-   "bytes": 23953,
-   "sha256": "b4bab7ae8fb05ce9dad26099a74816f655a22d793bba1e1ada2dfaa473a596f6",
+   "bytes": 23972,
+   "sha256": "1552326ebef9b7beddb9a936d523434178262a2fb6982832d0abe50fa0272a41",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2977,13 +3175,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/me/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 266324,
-   "sha256": "065a16df71c457a86386fbd93671935c2ffc90c9b9a8bc91cef78eeb6e520dae",
+   "bytes": 266340,
+   "sha256": "09609e7b04bd10d82e5bc19200fea88fa524d0539adc9059f3ae5e6af5b18535",
    "features": 108,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -2992,13 +3191,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/me/me.geojson": {
    "kind": "amministrativi",
-   "bytes": 47486,
-   "sha256": "d6d685d21673f4f1286d397d5b3d2d169cf0b101b8b6edc911d81d0d8a46b133",
+   "bytes": 47505,
+   "sha256": "26b7e2386d459133dc93c6f3d975e2e04237047d014f4fb111d64280267398fb",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3007,13 +3207,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/pa/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 294042,
-   "sha256": "cbf882d3629446f5a73f176d58755da52ae51189bc752a39b38711262c0d8f86",
+   "bytes": 294058,
+   "sha256": "84560312dde7561f97785ba710f1b87d72f8dc5f8bd0ad5bd91b0786f6c901fb",
    "features": 82,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3022,13 +3223,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/pa/pa.geojson": {
    "kind": "amministrativi",
-   "bytes": 37695,
-   "sha256": "574d2bdc610614db3f28217028fca51887b92dcd6ac8183d573689c1d8af7cb2",
+   "bytes": 37714,
+   "sha256": "0f76638545a7301fbc6c2c432cd3ba9798ee37a6be74bc3a0235f71930516a7a",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3037,13 +3239,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 288362,
-   "sha256": "acdc6c0ab15d806246b39b87f84985f335b7fd6af2e8408bae7efe33c2f82c8b",
+   "bytes": 288381,
+   "sha256": "0b2e920885fe655235788f970f8368e0fa3da7d05653f1d444e9dca95d83a7f0",
    "features": 9,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3052,13 +3255,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/rg/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 58636,
-   "sha256": "dc6c090b56841bdd93bb2ef18d3dd3d902e261c5b12a6095c720dd635e8f66e7",
+   "bytes": 58652,
+   "sha256": "8884016ed7e2627941a32ec94d89e837f98b7fd81037a74e6331976a082e450f",
    "features": 12,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3067,13 +3271,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/rg/rg.geojson": {
    "kind": "amministrativi",
-   "bytes": 19406,
-   "sha256": "be67d4115716adf8e5478ac8b0f8044fed9b292fb7feef1bab80b81927e01937",
+   "bytes": 19425,
+   "sha256": "3ed0eea4d9847475aac969ad5bc847cc8c84196c89cb9df47849e3019d7ec80d",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3082,13 +3287,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/sr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 93374,
-   "sha256": "b2202e99adae03da2fd50d3f934863956a2c5ec4b117f57339424dbba3681bfb",
+   "bytes": 93390,
+   "sha256": "f43ff15c07a29533c5633b18b17b5c6827e57fd290e37e11b38fd2a349571259",
    "features": 21,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3097,13 +3303,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/sr/sr.geojson": {
    "kind": "amministrativi",
-   "bytes": 30094,
-   "sha256": "4ea41d80e6307830d3b523856140c3f13f4d86b1f1631be8099597c128b0b429",
+   "bytes": 30113,
+   "sha256": "3b0df0b9d10e5c4a73ac1e0ea039dfa51e831d262f832f2e5da01fa1fe790576",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3112,13 +3319,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/tp/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 108653,
-   "sha256": "eb3c2b3dcfa997dca532b6494c8a090e17782288b9bdddac34215eb8bc616762",
+   "bytes": 108669,
+   "sha256": "d4b526c6016ec88d6838587b3c59e3ee18c1ce39636f607213658e212651ff62",
    "features": 25,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3127,13 +3335,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/tp/tp.geojson": {
    "kind": "amministrativi",
-   "bytes": 32447,
-   "sha256": "1206f8e35704e3e6d77fbbf447263195087dc9519dafd5db389fe0dba4a45cbc",
+   "bytes": 32466,
+   "sha256": "ff9a8f0d3079116572561c58822a555eb4a13bf7d14095e45a7783c8ab90fab4",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3142,13 +3351,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/sicilia.geojson": {
    "kind": "amministrativi",
-   "bytes": 112016,
-   "sha256": "c0bf0a29a7bc87ec12af220388a5098523f81befb6c90936b7a23a30b4f78e03",
+   "bytes": 112033,
+   "sha256": "f76f42919b802fc8854820046c5149c30f3507b1c6393bdab43751c70896f79c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3157,13 +3367,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ar/ar.geojson": {
    "kind": "amministrativi",
-   "bytes": 28025,
-   "sha256": "2f1f97503d9953cbabf6a9ff421847aa018f5bd2d976185743efbc52481266c6",
+   "bytes": 28044,
+   "sha256": "ec1905943d9d0dfe4a8f71071ea4a46e57752d6617139a9a3bed5b88562f264c",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3172,13 +3383,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ar/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 141278,
-   "sha256": "1de7bbfaca10b87537f4a9e0ca63f2f6c528f68e93abca00789b6e84fb2f5eab",
+   "bytes": 141294,
+   "sha256": "c78d34498cdc0e01e60429d7f5d6297d7ff00f1b0df94ae02915f197e409205e",
    "features": 36,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3187,13 +3399,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/fi/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 158139,
-   "sha256": "7dad9b5cb7d4eb8d86fb42d9e23054c48b5fd842bcce56088da35ec7a36d4f25",
+   "bytes": 158155,
+   "sha256": "711d3abcc56dc3728fe902a80ae7ab3ca3cc9ae8fb3868e5b9571ea9f33bab6e",
    "features": 41,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3202,13 +3415,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/fi/fi.geojson": {
    "kind": "amministrativi",
-   "bytes": 29423,
-   "sha256": "d5d62556fac6510df5061a6d811c28e1aaa5aeb13d9983789ad452c842c1d1de",
+   "bytes": 29442,
+   "sha256": "afa89a5b8069379dc02f05e466ee3f788d172546f297108aafe8ba0be4b7eff3",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3217,13 +3431,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/gr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 141725,
-   "sha256": "a2ee2b7e70630245941c72f93dae0eb18ee59429968c13a18fa3a4cf0ba8feec",
+   "bytes": 141741,
+   "sha256": "cb179f3d2b21bc1e63c2c5a422ac3fd86c201782fd3117553d3834446dcac0d4",
    "features": 28,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3232,13 +3447,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/gr/gr.geojson": {
    "kind": "amministrativi",
-   "bytes": 40017,
-   "sha256": "ba9464b0620f28f8fdb09b71ba1aa90fcce47dfed26234472557de4ba75a20a2",
+   "bytes": 40036,
+   "sha256": "f2466e0cdbf64df802a6d0c8b54e083cee7dff2d134ee6015e4e9a249cab66fd",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3247,13 +3463,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/li/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 76586,
-   "sha256": "90788d4dfb5a81a6166e64a51e81003e90af40a9645c5b8cb96c3988450704a6",
+   "bytes": 76602,
+   "sha256": "e401a1cfd74715003b9a4f981852e0360e1a65b411ebf847031ae3cf3cb890da",
    "features": 19,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3262,13 +3479,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/li/li.geojson": {
    "kind": "amministrativi",
-   "bytes": 41810,
-   "sha256": "2d30c641cfe93cf9f0eed46ed22cb6b3a3674984484ace18c4201d2b017a3f4c",
+   "bytes": 41829,
+   "sha256": "f421752b968d2b1ca1dd5d164b425a0e0c787f07fcd78aedac6286eb97283212",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3277,13 +3495,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/lu/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 104353,
-   "sha256": "55d4736c437c0a4e21cd2485ac7a971f955120fe6c4331db101961fb2cd36831",
+   "bytes": 104369,
+   "sha256": "ab3d024f98dc7c370e80a44772d380d5e2b0bb5c008a57d39028b8ddebe34d38",
    "features": 33,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3292,13 +3511,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/lu/lu.geojson": {
    "kind": "amministrativi",
-   "bytes": 13359,
-   "sha256": "5fdbcd904cd55872b1de20b555049ce62cdf2c8a7880477eb840217050b87f84",
+   "bytes": 13378,
+   "sha256": "aa0227af4e9fccc88b57de60d429ea78f4ad0c5d9c7a790e2d08253f53e5b263",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3307,13 +3527,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ms/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 55425,
-   "sha256": "4a9c111ee0f0d72af93c140757713047a442752908a2a94f34dc4ddbc81da550",
+   "bytes": 55441,
+   "sha256": "dd2341be07d87ee0a4f06808f2fa913d5e494bbec1d02e10fe39830381824255",
    "features": 17,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3322,13 +3543,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ms/ms.geojson": {
    "kind": "amministrativi",
-   "bytes": 14786,
-   "sha256": "da5cde542df5d57072b071b5c89dbb44a03169d1f55e247475c95f7c43490dff",
+   "bytes": 14805,
+   "sha256": "b5946f1e50cdc9f1638acc466679da1a6a6668f48da2777b7be078cd87f294e5",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3337,13 +3559,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pi/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 140148,
-   "sha256": "18e9c4b889430c29e6db6acd09dfe87016b901d6e1b87c7bd637fc4a54bf1395",
+   "bytes": 140164,
+   "sha256": "0a28cbcaab8e15b4ba2c8ac3566f0cf9ce88ef8a76baa0795ffbaa0b81f93d69",
    "features": 37,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3352,13 +3575,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pi/pi.geojson": {
    "kind": "amministrativi",
-   "bytes": 26621,
-   "sha256": "d54c124b243559a76f796e18ca38743f7d5d4a0e2a31a78c2c3a2c1bef74f6b9",
+   "bytes": 26640,
+   "sha256": "31ab6a7f09c6e8766fdef6bcb08f3abb0dc3c0dfad19498ccebd6b1fe1773a80",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3367,13 +3591,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/po/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 19884,
-   "sha256": "36c277c9b7b49a57ae122f7aeafb214b829789d3d37800c7cc6577f56524405b",
+   "bytes": 19900,
+   "sha256": "f56e8a6f658f3deaa8fafc6edcae7669b89d277e2df4e05fff949f14a0b7f2d3",
    "features": 7,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3382,13 +3607,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/po/po.geojson": {
    "kind": "amministrativi",
-   "bytes": 8772,
-   "sha256": "cc06fbae3b1c2bde31ac40b82c9607194474dccda46aa2e296dfc8a904054682",
+   "bytes": 8791,
+   "sha256": "ed5ae818496b616dac5afb4362edb8739aa5aaa7186c54d0c47c23e8813cf404",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3397,13 +3623,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 242180,
-   "sha256": "8fb631a27d14af0a7972ef10a1d6434f075988eac6281d1e9270419de2d1260f",
+   "bytes": 242199,
+   "sha256": "854d014cb859f349f3f0a75bfeb8973210a0abb0f8c1ffcd1e4e40be577a0cea",
    "features": 10,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3412,13 +3639,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pt/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 54901,
-   "sha256": "0b8088d55ae2ff010649de476849398332b801dc3260343963c2dd15b9448273",
+   "bytes": 54917,
+   "sha256": "70e21ef2cf54ab42064daba16e8f3bf7c078abe3643e90ba5ff33282a4e30a54",
    "features": 20,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3427,13 +3655,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pt/pt.geojson": {
    "kind": "amministrativi",
-   "bytes": 11937,
-   "sha256": "617d084db97b889d00b7b250fa30e2426d689313e8c99f17bba27631456953bb",
+   "bytes": 11956,
+   "sha256": "20aa8893ff2a396872ff2fb8a9c3372c15b4ce1994a89c934d9bb77e5b6365a9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3442,13 +3671,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/si/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 156196,
-   "sha256": "f5dd64a5b30baa77758ccabed474769f7e8b28078877bfab9baf60c74055556b",
+   "bytes": 156212,
+   "sha256": "06917108afebf0461bb8ea6edd88570603422c7b683ae94f9781309feec220da",
    "features": 35,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3457,13 +3687,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/si/si.geojson": {
    "kind": "amministrativi",
-   "bytes": 29874,
-   "sha256": "6fce7add01751740a4de0d7d876cd8244ad985a86a1f4c5183e21639d73283f6",
+   "bytes": 29893,
+   "sha256": "74827864e6adce8afb3b82ddbca45671546f95c888b8f808199efd619680543d",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3472,13 +3703,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/toscana.geojson": {
    "kind": "amministrativi",
-   "bytes": 106571,
-   "sha256": "b3a7bea0c71079e71f505109d04a1417372f57bcae76bc188f1ef7998e977d16",
+   "bytes": 106588,
+   "sha256": "8aab3b2906cb4576ffb5321eba1651fdf3b5235a756d750eae5bd561328c75cc",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3487,13 +3719,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/bz/bz.geojson": {
    "kind": "amministrativi",
-   "bytes": 42372,
-   "sha256": "d4bbd49ed40e6c16be4448b4d8bb1adea8130945c44ebe8fc2bb5b55a95139eb",
+   "bytes": 42391,
+   "sha256": "6befeb525b065ccf3303dfa63d37970327a8a2d25b783e41fbb83d59773ba808",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3502,13 +3735,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/bz/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 380932,
-   "sha256": "4619fddb81a04f040303a00a42256738b86b8c1fde64a845f9ce9313ddd6d689",
+   "bytes": 380948,
+   "sha256": "46d076e8c81d2b4491237de8b0c425106d37802eed72337025d47b1458088ce1",
    "features": 116,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3517,13 +3751,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 87080,
-   "sha256": "6c5b6d608066b5cf9a371dfc46fa78e4ebccf70b1ff6bc6d76520be84cf3984f",
+   "bytes": 87099,
+   "sha256": "9727bb9aee9c7658deac2147aa60459dc70ba338104103b2fc2aead70e1fc950",
    "features": 2,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3532,13 +3767,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/tn/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 452223,
-   "sha256": "a23eff51263a5ffe6b1e4a307c4d20e2d892cd55bf3996cc6074a83fff8f7587",
+   "bytes": 452239,
+   "sha256": "06a0c015994dd63b5fbfa6aa1d20a639f1a586a5332328edfd8f8dc8235e4aa4",
    "features": 166,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3547,13 +3783,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/tn/tn.geojson": {
    "kind": "amministrativi",
-   "bytes": 44962,
-   "sha256": "08e1adf504aa5bf4ae10315d0d41455515d78177bb69776e13d45d9cc46a1633",
+   "bytes": 44981,
+   "sha256": "e3f4ad9a33af61375bbacfbb06ce10fc779523beaf04603d0a20e89af347f36e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3562,13 +3799,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/trentino-alto-adige-sudtirol.geojson": {
    "kind": "amministrativi",
-   "bytes": 56399,
-   "sha256": "fc3c3e7ed9569843b186bd5e4abcd2080cc45aa807240ed99d6dc90626f5dcd2",
+   "bytes": 56416,
+   "sha256": "3ff3fd5d7509dd172d542bd539ded48a20eab697612bd9d8a3333e85b23d87e3",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3577,13 +3815,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/pg/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 225531,
-   "sha256": "a9a3866a7005b9de6798b6b53e767ebd3abe3fb460736957e5efeb9f8b7d993f",
+   "bytes": 225547,
+   "sha256": "51022b52d85a6a1f89c5f87ee6f516df115ddec1f63a5a8a483e0d4f7be20526",
    "features": 59,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3592,13 +3831,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/pg/pg.geojson": {
    "kind": "amministrativi",
-   "bytes": 44973,
-   "sha256": "220c463e2aff69e841cb0ab2b3d1d40ddd327e9e9e0f21164c3c1807f1286ad5",
+   "bytes": 44992,
+   "sha256": "d3c6e1f5b60b98f5627635f1167d5a12b9b538ced0f2ac5ba440c4b72b72bac9",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3607,13 +3847,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 70133,
-   "sha256": "3d46469606d34f975fe405fb45629df6b0ba71b338742ac68d67d35672cabebc",
+   "bytes": 70152,
+   "sha256": "d5a293db278f24dcc9d03992b1b58b9448d1c271cd6cb52fb55ad84c8d28d720",
    "features": 2,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3622,13 +3863,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/tr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 97760,
-   "sha256": "ea36b020c1b88440b78452c15a97a1cfd9e542fbb467d20ef096c2f38956e685",
+   "bytes": 97776,
+   "sha256": "c4eabd496e9abcd504cb45a70095eef45e9f30252899982517627d0754d2d0ee",
    "features": 33,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3637,13 +3879,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/tr/tr.geojson": {
    "kind": "amministrativi",
-   "bytes": 25430,
-   "sha256": "3e1441e54f1337c6085c6a085906d987b739c3e220aca4d11c60c914313b17a1",
+   "bytes": 25449,
+   "sha256": "b3fc40f098ed93125919c26258b27d3aa9a6c9a5521a76dae4e6741194a3ba7f",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3652,13 +3895,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/umbria.geojson": {
    "kind": "amministrativi",
-   "bytes": 47390,
-   "sha256": "382aefa61033067de5e046ef6ea26ae89caafa05c42fc715dbc9a160b4c71b5f",
+   "bytes": 47407,
+   "sha256": "df1a18be88097d7078899af2110e0da58cb17329607c84c5545cbd8932a863bf",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3667,13 +3911,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/province/ao/ao.geojson": {
    "kind": "amministrativi",
-   "bytes": 20541,
-   "sha256": "870651c0c73f9ddbb16e34af33ffff1c22d2d8c17d7ff1e3dd33c05e4228c1ea",
+   "bytes": 20560,
+   "sha256": "66b607a609531d6cc073fc8e1de0be0f1d9299baa5633cf88283b8fb47c1b92e",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3682,13 +3927,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/province/ao/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 172759,
-   "sha256": "8c68d7c73513a4d556d85b6c1e7613f77069ab40837b4504c3e02b7317c81dea",
+   "bytes": 172775,
+   "sha256": "f0d95a849a2b5c3359bb74f7236542775a8669fc95528fb87e78375c7ad993f6",
    "features": 74,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3697,13 +3943,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 20542,
-   "sha256": "133d3c47ab66c8925e8df000ed7685e166b32584ee636bcb01c517e2c4a3024a",
+   "bytes": 20561,
+   "sha256": "d8cb517509d98bd799924ca2445078acba964e843dde7425501aa8e1e73c1abb",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3712,13 +3959,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/valle-d-aosta-vallee-d-aoste.geojson": {
    "kind": "amministrativi",
-   "bytes": 20358,
-   "sha256": "bbadd8c2c07c07ea2fc5d43d3198af4e62d82e9931adea81fdd9cb7a37dd984b",
+   "bytes": 20375,
+   "sha256": "571c4d2cc830ab6248237c006a0653e4f501a3ef2c78272cdfc7fbe037afc960",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3727,13 +3975,14 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/bl/bl.geojson": {
    "kind": "amministrativi",
-   "bytes": 29903,
-   "sha256": "78279c8ec26e4c095fa0df7f499e57ae921613a28bc41c9ea6b382fb5a70d854",
+   "bytes": 29922,
+   "sha256": "ce540d6fedceec03badcb9641dd357c026fa123072fc905a663780a7f764b43f",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3742,13 +3991,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/bl/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 174754,
-   "sha256": "6103fabe99dd4cdf28684b2e46a96cfdedbf31f2a4842e370a8660a1335da311",
+   "bytes": 174770,
+   "sha256": "e11d49ea66c7b375489ed2559569baaf5db1bc812c031b60b6de5f451218a05b",
    "features": 60,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3757,13 +4007,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/pd/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 214764,
-   "sha256": "550d3c91ae190b252d095863cf6acf76c8bfcdc749a9e06384737d855577b83b",
+   "bytes": 214780,
+   "sha256": "c84f4e16b2afee4178fe2019abe72c3ea65e84a7cda4bf49a81e008427202bb8",
    "features": 101,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3772,13 +4023,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/pd/pd.geojson": {
    "kind": "amministrativi",
-   "bytes": 21617,
-   "sha256": "514d48be6aa51758a01188122b67dbb4831e0eb03355036356c4cf278e5ffa17",
+   "bytes": 21636,
+   "sha256": "151816b9b8722c6c514095792dcab81c6cdb5a38858bbe6464ab1dc18e181881",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3787,13 +4039,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/province.geojson": {
    "kind": "amministrativi",
-   "bytes": 173755,
-   "sha256": "9f462719baab2f79da893e87812af5a6fcf9ca5a6ca1cba8370dad21c0cd06e1",
+   "bytes": 173774,
+   "sha256": "aeba639c0ff5a99825a64912ac4855fbf91e666da1760b787bf61dcc3e11a2a1",
    "features": 7,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3802,13 +4055,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ro/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 131984,
-   "sha256": "8548e1d56c9535f9c0164e41672fe0a43f0185c90e5cc94cfbe904137391bba5",
+   "bytes": 132000,
+   "sha256": "c8be6a193634273358c2b6265927c921c6b23ca5d41c9f9404e93e435135f8fa",
    "features": 50,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3817,13 +4071,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ro/ro.geojson": {
    "kind": "amministrativi",
-   "bytes": 23787,
-   "sha256": "83e8c3fab5342beafc3680d9a4eee3e6924948028f24ccbaf8e06e94edd3d8ca",
+   "bytes": 23806,
+   "sha256": "9f7ea47639254373849ed8e6ce53291b27bfa0aa71cc82f1e451aa10bdc77b08",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3832,13 +4087,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/tv/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 211155,
-   "sha256": "4a676b458e64812921d967c017d3a4d529e0178fa5e52bba432775013fa6ce9b",
+   "bytes": 211171,
+   "sha256": "f685e35bab3df96e77319ac0579d23bdce293cc51dd60f428a44045b6c3dedad",
    "features": 94,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3847,13 +4103,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/tv/tv.geojson": {
    "kind": "amministrativi",
-   "bytes": 22687,
-   "sha256": "3a3b5dfdccec150c643505f39aebaf6e2e45147104fbc6c52253750001479b13",
+   "bytes": 22706,
+   "sha256": "f29a07041c39ad70720d94a7e292f967f47fb7e3a6d9e16f7bcb146f8c3892ac",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3862,13 +4119,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ve/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 153485,
-   "sha256": "de9e8c03bf35e9505be6d0fb0d25a8631711fc9b729c3c5f543bc065a3184d23",
+   "bytes": 153501,
+   "sha256": "03865235f17dd50501c98572ebc1147bd72de05bef44f73c3040ec1f13c232c3",
    "features": 44,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3877,13 +4135,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ve/ve.geojson": {
    "kind": "amministrativi",
-   "bytes": 31364,
-   "sha256": "15ea1434c30653cf6ba3ccb3d603fdc721488a85914a1db5817c4f36efc168cf",
+   "bytes": 31383,
+   "sha256": "9154210b8fde4d137114fae874fb7982e528f67f8260413df1755eb867b87664",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3892,13 +4151,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vi/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 227997,
-   "sha256": "f6e47dd05f5c23c1fb85d21cbff9ad4da35547d8ea9f29d6314b166f17dd865b",
+   "bytes": 228013,
+   "sha256": "faecc0c84595d3800e603c231d611ee2a120b263697e2f8c8de1a78238684886",
    "features": 113,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3907,13 +4167,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vi/vi.geojson": {
    "kind": "amministrativi",
-   "bytes": 24069,
-   "sha256": "488cb15739b6578d8e0eb89894c690456f7b67b9dd73555cd4ec7a8ca06ac290",
+   "bytes": 24088,
+   "sha256": "a4c42b4abfb7e17118806246153b32bdd3d66a35e1b0a53404d61a93b106df5b",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3922,13 +4183,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vr/comuni/comuni.geojson": {
    "kind": "amministrativi",
-   "bytes": 243020,
-   "sha256": "2370bdb33b4a3c7d8ea02f714dcc20ce914f5e99bc7099b2def246e95b76dc70",
+   "bytes": 243036,
+   "sha256": "9c6c5ed50fd3ddcc0f7496c1be6bf83c8885503eeb30b3f4b97290888f211e08",
    "features": 98,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3937,13 +4199,14 @@
     "group": "Confini amministrativi",
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Comune"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vr/vr.geojson": {
    "kind": "amministrativi",
-   "bytes": 21957,
-   "sha256": "f058fd48df44a1e8089ad4dd34aaf7fbaf794d38e662fea06ce4d2721ff1136d",
+   "bytes": 21976,
+   "sha256": "c09654f6363abf73b5cd8e348bb1c45e3ce779d0aacfcdf8fda5646d1d15c738",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3952,13 +4215,14 @@
     "group": "Confini amministrativi",
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Provincia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/veneto.geojson": {
    "kind": "amministrativi",
-   "bytes": 76340,
-   "sha256": "8a33c3aa5eb1a364ab0e7c57b2ee50713980f5632155436e8f8c01d0dbae6b48",
+   "bytes": 76357,
+   "sha256": "d9e8a1ca4ea5847aaf7109195eed66a8d65657353f2ae3893c21a31b1aaf9938",
    "features": 1,
    "geometry": "area",
    "license": "istat-cc-by",
@@ -3967,7 +4231,8 @@
     "group": "Confini amministrativi",
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
-    "url": "https://github.com/guglielmo/geojson-italy"
+    "url": "https://github.com/guglielmo/geojson-italy",
+    "item": "Regione"
    }
   },
   "layers/sociali/italia/regioni/lazio/province/rm/comuni/roma/centri-sociali/centri-sociali.geojson": {
