@@ -1,0 +1,24 @@
+{
+  "title": "Quartieri di Roma Capitale (334, geografia 2026)",
+  "type": "amministrativi",
+  "features": 334,
+  "crs": "EPSG:4326",
+  "id_field": "codice",
+  "source": "Roma Capitale, GeoRoma geoportal (aree della deliberazione n. 150/2026)",
+  "source_url": "https://geoportale.comune.roma.it",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Fonte: Roma Capitale - Geoportale di Roma Capitale (CC BY 4.0 / Art. 52 D.Lgs. 82/2005)",
+  "modifications": "File received as is (derived from quartieri-roma-2026 by Urbe Hub).",
+  "notes": "CC BY 4.0 as the default licence of Roma Capitale open data; the geoportal does not declare a licence on this specific layer (see THIRD_PARTY.md of urbe-hub/quartieri-roma-2026).",
+  "territory": {
+    "country": "IT",
+    "region": "lazio",
+    "province": "roma",
+    "comune": "roma",
+    "istat_region": "12",
+    "istat_province": "058",
+    "istat_comune": "058091"
+  },
+  "updated": "2026-12-08"
+}
