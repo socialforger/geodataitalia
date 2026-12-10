@@ -14,7 +14,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Abruzzo"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/aq/aq.geojson": {
@@ -30,7 +32,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "L'Aquila"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/aq/comuni/comuni.geojson": {
@@ -46,7 +50,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "L'Aquila"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/ch/ch.geojson": {
@@ -62,7 +68,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Chieti"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/ch/comuni/comuni.geojson": {
@@ -78,7 +86,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Chieti"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/pe/comuni/comuni.geojson": {
@@ -94,7 +104,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Pescara"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/pe/pe.geojson": {
@@ -110,7 +122,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Pescara"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/province.geojson": {
@@ -126,7 +140,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Abruzzo"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/te/comuni/comuni.geojson": {
@@ -142,7 +158,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Teramo"
    }
   },
   "layers/amministrativi/italia/regioni/abruzzo/province/te/te.geojson": {
@@ -158,7 +176,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Teramo"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/basilicata.geojson": {
@@ -174,7 +194,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Basilicata"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/mt/comuni/comuni.geojson": {
@@ -190,7 +212,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Matera"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/mt/mt.geojson": {
@@ -206,7 +230,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Matera"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/province.geojson": {
@@ -222,7 +248,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Basilicata"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/pz/comuni/comuni.geojson": {
@@ -238,7 +266,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Potenza"
    }
   },
   "layers/amministrativi/italia/regioni/basilicata/province/pz/pz.geojson": {
@@ -254,7 +284,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Potenza"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/calabria.geojson": {
@@ -270,7 +302,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Calabria"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cs/comuni/comuni.geojson": {
@@ -286,7 +320,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Cosenza"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cs/cs.geojson": {
@@ -302,7 +338,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Cosenza"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cz/comuni/comuni.geojson": {
@@ -318,7 +356,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Catanzaro"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/cz/cz.geojson": {
@@ -334,7 +374,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Catanzaro"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/kr/comuni/comuni.geojson": {
@@ -350,7 +392,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Crotone"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/kr/kr.geojson": {
@@ -366,7 +410,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Crotone"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/province.geojson": {
@@ -382,7 +428,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Calabria"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/rc/comuni/comuni.geojson": {
@@ -398,7 +446,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Reggio Calabria"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/rc/rc.geojson": {
@@ -414,7 +464,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Reggio Calabria"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/vv/comuni/comuni.geojson": {
@@ -430,7 +482,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Vibo Valentia"
    }
   },
   "layers/amministrativi/italia/regioni/calabria/province/vv/vv.geojson": {
@@ -446,7 +500,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Vibo Valentia"
    }
   },
   "layers/amministrativi/italia/regioni/campania/campania.geojson": {
@@ -462,7 +518,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Campania"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/av/av.geojson": {
@@ -478,7 +536,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Avellino"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/av/comuni/comuni.geojson": {
@@ -494,7 +554,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Avellino"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/bn/bn.geojson": {
@@ -510,7 +572,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Benevento"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/bn/comuni/comuni.geojson": {
@@ -526,7 +590,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Benevento"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/ce/ce.geojson": {
@@ -542,7 +608,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Caserta"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/ce/comuni/comuni.geojson": {
@@ -558,7 +626,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Caserta"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/na/comuni/comuni.geojson": {
@@ -574,7 +644,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Napoli"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/na/na.geojson": {
@@ -590,7 +662,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Napoli"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/province.geojson": {
@@ -606,7 +680,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Campania"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/sa/comuni/comuni.geojson": {
@@ -622,7 +698,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Salerno"
    }
   },
   "layers/amministrativi/italia/regioni/campania/province/sa/sa.geojson": {
@@ -638,7 +716,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Salerno"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/emilia-romagna.geojson": {
@@ -654,7 +734,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Emilia-Romagna"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/bo/bo.geojson": {
@@ -670,7 +752,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Bologna"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/bo/comuni/comuni.geojson": {
@@ -686,7 +770,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Bologna"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fc/comuni/comuni.geojson": {
@@ -702,7 +788,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Forlì-Cesena"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fc/fc.geojson": {
@@ -718,7 +806,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Forlì-Cesena"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fe/comuni/comuni.geojson": {
@@ -734,7 +824,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Ferrara"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/fe/fe.geojson": {
@@ -750,7 +842,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Ferrara"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/mo/comuni/comuni.geojson": {
@@ -766,7 +860,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Modena"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/mo/mo.geojson": {
@@ -782,7 +878,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Modena"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pc/comuni/comuni.geojson": {
@@ -798,7 +896,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Piacenza"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pc/pc.geojson": {
@@ -814,7 +914,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Piacenza"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pr/comuni/comuni.geojson": {
@@ -830,7 +932,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Parma"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/pr/pr.geojson": {
@@ -846,7 +950,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Parma"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/province.geojson": {
@@ -862,7 +968,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Emilia-Romagna"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/ra/comuni/comuni.geojson": {
@@ -878,7 +986,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Ravenna"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/ra/ra.geojson": {
@@ -894,7 +1004,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Ravenna"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/re/comuni/comuni.geojson": {
@@ -910,7 +1022,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Reggio nell'Emilia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/re/re.geojson": {
@@ -926,7 +1040,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Reggio nell'Emilia"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/rn/comuni/comuni.geojson": {
@@ -942,7 +1058,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Rimini"
    }
   },
   "layers/amministrativi/italia/regioni/emilia-romagna/province/rn/rn.geojson": {
@@ -958,7 +1076,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Rimini"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/friuli-venezia-giulia.geojson": {
@@ -974,7 +1094,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Friuli-Venezia Giulia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/go/comuni/comuni.geojson": {
@@ -990,7 +1112,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Gorizia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/go/go.geojson": {
@@ -1006,7 +1130,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Gorizia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/pn/comuni/comuni.geojson": {
@@ -1022,7 +1148,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Pordenone"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/pn/pn.geojson": {
@@ -1038,7 +1166,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Pordenone"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/province.geojson": {
@@ -1054,7 +1184,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Friuli-Venezia Giulia"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ts/comuni/comuni.geojson": {
@@ -1070,7 +1202,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Trieste"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ts/ts.geojson": {
@@ -1086,7 +1220,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Trieste"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ud/comuni/comuni.geojson": {
@@ -1102,7 +1238,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Udine"
    }
   },
   "layers/amministrativi/italia/regioni/friuli-venezia-giulia/province/ud/ud.geojson": {
@@ -1118,7 +1256,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Udine"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/lazio.geojson": {
@@ -1134,7 +1274,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Lazio"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/fr/comuni/comuni.geojson": {
@@ -1150,7 +1292,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Frosinone"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/fr/fr.geojson": {
@@ -1166,7 +1310,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Frosinone"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/lt/comuni/comuni.geojson": {
@@ -1182,7 +1328,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Latina"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/lt/lt.geojson": {
@@ -1198,7 +1346,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Latina"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/province.geojson": {
@@ -1214,7 +1364,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Lazio"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/ri/comuni/comuni.geojson": {
@@ -1230,7 +1382,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Rieti"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/ri/ri.geojson": {
@@ -1246,7 +1400,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Rieti"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/comuni.geojson": {
@@ -1262,7 +1418,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Roma"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/municipi/municipi.geojson": {
@@ -1277,7 +1435,9 @@
     "group": "Confini amministrativi",
     "color": "#7a1f3d",
     "source": "OpenStreetMap contributors",
-    "item": "Municipio"
+    "item": "Municipio",
+    "kind": "Municipi",
+    "place": "Roma"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/quartieri/quartieri.geojson": {
@@ -1292,7 +1452,9 @@
     "group": "Confini amministrativi",
     "color": "#c0392b",
     "source": "Roma Capitale, GeoRoma geoportal",
-    "item": "Quartiere"
+    "item": "Quartiere",
+    "kind": "Quartieri",
+    "place": "Roma"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/roma.geojson": {
@@ -1308,7 +1470,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comune",
+    "place": "Roma"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/comuni/roma/zone-urbanistiche/zone-urbanistiche.geojson": {
@@ -1320,7 +1484,9 @@
    "license": "unknown",
    "meta": {
     "group": "Confini amministrativi",
-    "item": "Zona urbanistica"
+    "item": "Zona urbanistica",
+    "kind": "Zone urbanistiche",
+    "place": "Roma"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/rm/rm.geojson": {
@@ -1336,7 +1502,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Roma"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/vt/comuni/comuni.geojson": {
@@ -1352,7 +1520,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Viterbo"
    }
   },
   "layers/amministrativi/italia/regioni/lazio/province/vt/vt.geojson": {
@@ -1368,7 +1538,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Viterbo"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/liguria.geojson": {
@@ -1384,7 +1556,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Liguria"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/ge/comuni/comuni.geojson": {
@@ -1400,7 +1574,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Genova"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/ge/ge.geojson": {
@@ -1416,7 +1592,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Genova"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/im/comuni/comuni.geojson": {
@@ -1432,7 +1610,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Imperia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/im/im.geojson": {
@@ -1448,7 +1628,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Imperia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/province.geojson": {
@@ -1464,7 +1646,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Liguria"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sp/comuni/comuni.geojson": {
@@ -1480,7 +1664,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "La Spezia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sp/sp.geojson": {
@@ -1496,7 +1682,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "La Spezia"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sv/comuni/comuni.geojson": {
@@ -1512,7 +1700,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Savona"
    }
   },
   "layers/amministrativi/italia/regioni/liguria/province/sv/sv.geojson": {
@@ -1528,7 +1718,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Savona"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/lombardia.geojson": {
@@ -1544,7 +1736,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Lombardia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bg/bg.geojson": {
@@ -1560,7 +1754,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Bergamo"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bg/comuni/comuni.geojson": {
@@ -1576,7 +1772,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Bergamo"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bs/bs.geojson": {
@@ -1592,7 +1790,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Brescia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/bs/comuni/comuni.geojson": {
@@ -1608,7 +1808,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Brescia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/co/co.geojson": {
@@ -1624,7 +1826,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Como"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/co/comuni/comuni.geojson": {
@@ -1640,7 +1844,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Como"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/cr/comuni/comuni.geojson": {
@@ -1656,7 +1862,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Cremona"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/cr/cr.geojson": {
@@ -1672,7 +1880,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Cremona"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lc/comuni/comuni.geojson": {
@@ -1688,7 +1898,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Lecco"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lc/lc.geojson": {
@@ -1704,7 +1916,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Lecco"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lo/comuni/comuni.geojson": {
@@ -1720,7 +1934,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Lodi"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/lo/lo.geojson": {
@@ -1736,7 +1952,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Lodi"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mb/comuni/comuni.geojson": {
@@ -1752,7 +1970,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Monza e della Brianza"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mb/mb.geojson": {
@@ -1768,7 +1988,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Monza e della Brianza"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mi/comuni/comuni.geojson": {
@@ -1784,7 +2006,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Milano"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mi/mi.geojson": {
@@ -1800,7 +2024,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Milano"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mn/comuni/comuni.geojson": {
@@ -1816,7 +2042,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Mantova"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/mn/mn.geojson": {
@@ -1832,7 +2060,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Mantova"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/province.geojson": {
@@ -1848,7 +2078,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Lombardia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/pv/comuni/comuni.geojson": {
@@ -1864,7 +2096,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Pavia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/pv/pv.geojson": {
@@ -1880,7 +2114,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Pavia"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/so/comuni/comuni.geojson": {
@@ -1896,7 +2132,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Sondrio"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/so/so.geojson": {
@@ -1912,7 +2150,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Sondrio"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/va/comuni/comuni.geojson": {
@@ -1928,7 +2168,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Varese"
    }
   },
   "layers/amministrativi/italia/regioni/lombardia/province/va/va.geojson": {
@@ -1944,7 +2186,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Varese"
    }
   },
   "layers/amministrativi/italia/regioni/marche/marche.geojson": {
@@ -1960,7 +2204,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Marche"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/an/an.geojson": {
@@ -1976,7 +2222,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Ancona"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/an/comuni/comuni.geojson": {
@@ -1992,7 +2240,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Ancona"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/ap/ap.geojson": {
@@ -2008,7 +2258,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Ascoli Piceno"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/ap/comuni/comuni.geojson": {
@@ -2024,7 +2276,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Ascoli Piceno"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/fm/comuni/comuni.geojson": {
@@ -2040,7 +2294,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Fermo"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/fm/fm.geojson": {
@@ -2056,7 +2312,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Fermo"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/mc/comuni/comuni.geojson": {
@@ -2072,7 +2330,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Macerata"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/mc/mc.geojson": {
@@ -2088,7 +2348,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Macerata"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/province.geojson": {
@@ -2104,7 +2366,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Marche"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/pu/comuni/comuni.geojson": {
@@ -2120,7 +2384,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Pesaro e Urbino"
    }
   },
   "layers/amministrativi/italia/regioni/marche/province/pu/pu.geojson": {
@@ -2136,7 +2402,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Pesaro e Urbino"
    }
   },
   "layers/amministrativi/italia/regioni/molise/molise.geojson": {
@@ -2152,7 +2420,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Molise"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/cb/cb.geojson": {
@@ -2168,7 +2438,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Campobasso"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/cb/comuni/comuni.geojson": {
@@ -2184,7 +2456,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Campobasso"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/is/comuni/comuni.geojson": {
@@ -2200,7 +2474,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Isernia"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/is/is.geojson": {
@@ -2216,7 +2492,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Isernia"
    }
   },
   "layers/amministrativi/italia/regioni/molise/province/province.geojson": {
@@ -2232,7 +2510,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Molise"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/piemonte.geojson": {
@@ -2248,7 +2528,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Piemonte"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/al/al.geojson": {
@@ -2264,7 +2546,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Alessandria"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/al/comuni/comuni.geojson": {
@@ -2280,7 +2564,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Alessandria"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/at/at.geojson": {
@@ -2296,7 +2582,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Asti"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/at/comuni/comuni.geojson": {
@@ -2312,7 +2600,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Asti"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/bi/bi.geojson": {
@@ -2328,7 +2618,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Biella"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/bi/comuni/comuni.geojson": {
@@ -2344,7 +2636,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Biella"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/cn/cn.geojson": {
@@ -2360,7 +2654,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Cuneo"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/cn/comuni/comuni.geojson": {
@@ -2376,7 +2672,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Cuneo"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/no/comuni/comuni.geojson": {
@@ -2392,7 +2690,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Novara"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/no/no.geojson": {
@@ -2408,7 +2708,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Novara"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/province.geojson": {
@@ -2424,7 +2726,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Piemonte"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/to/comuni/comuni.geojson": {
@@ -2440,7 +2744,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Torino"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/to/to.geojson": {
@@ -2456,7 +2762,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Torino"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vb/comuni/comuni.geojson": {
@@ -2472,7 +2780,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Verbano-Cusio-Ossola"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vb/vb.geojson": {
@@ -2488,7 +2798,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Verbano-Cusio-Ossola"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vc/comuni/comuni.geojson": {
@@ -2504,7 +2816,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Vercelli"
    }
   },
   "layers/amministrativi/italia/regioni/piemonte/province/vc/vc.geojson": {
@@ -2520,7 +2834,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Vercelli"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ba/ba.geojson": {
@@ -2536,7 +2852,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Bari"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ba/comuni/comuni.geojson": {
@@ -2552,7 +2870,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Bari"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/br/br.geojson": {
@@ -2568,7 +2888,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Brindisi"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/br/comuni/comuni.geojson": {
@@ -2584,7 +2906,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Brindisi"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/bt/bt.geojson": {
@@ -2600,7 +2924,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Barletta-Andria-Trani"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/bt/comuni/comuni.geojson": {
@@ -2616,7 +2942,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Barletta-Andria-Trani"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/fg/comuni/comuni.geojson": {
@@ -2632,7 +2960,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Foggia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/fg/fg.geojson": {
@@ -2648,7 +2978,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Foggia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/le/comuni/comuni.geojson": {
@@ -2664,7 +2996,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Lecce"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/le/le.geojson": {
@@ -2680,7 +3014,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Lecce"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/province.geojson": {
@@ -2696,7 +3032,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Puglia"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ta/comuni/comuni.geojson": {
@@ -2712,7 +3050,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Taranto"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/province/ta/ta.geojson": {
@@ -2728,7 +3068,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Taranto"
    }
   },
   "layers/amministrativi/italia/regioni/puglia/puglia.geojson": {
@@ -2744,7 +3086,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Puglia"
    }
   },
   "layers/amministrativi/italia/regioni/regioni.geojson": {
@@ -2760,7 +3104,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regioni",
+    "place": "Italia"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ca/ca.geojson": {
@@ -2776,7 +3122,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Cagliari"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ca/comuni/comuni.geojson": {
@@ -2792,7 +3140,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Cagliari"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ci/ci.geojson": {
@@ -2808,7 +3158,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Sulcis Iglesiente"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ci/comuni/comuni.geojson": {
@@ -2824,7 +3176,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Sulcis Iglesiente"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/nu/comuni/comuni.geojson": {
@@ -2840,7 +3194,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Nuoro"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/nu/nu.geojson": {
@@ -2856,7 +3212,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Nuoro"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/og/comuni/comuni.geojson": {
@@ -2872,7 +3230,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Ogliastra"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/og/og.geojson": {
@@ -2888,7 +3248,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Ogliastra"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/or/comuni/comuni.geojson": {
@@ -2904,7 +3266,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Oristano"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/or/or.geojson": {
@@ -2920,7 +3284,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Oristano"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ot/comuni/comuni.geojson": {
@@ -2936,7 +3302,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Gallura Nord-Est Sardegna"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ot/ot.geojson": {
@@ -2952,7 +3320,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Gallura Nord-Est Sardegna"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/province.geojson": {
@@ -2968,7 +3338,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Sardegna"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ss/comuni/comuni.geojson": {
@@ -2984,7 +3356,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Sassari"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/ss/ss.geojson": {
@@ -3000,7 +3374,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Sassari"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/vs/comuni/comuni.geojson": {
@@ -3016,7 +3392,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Medio Campidano"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/province/vs/vs.geojson": {
@@ -3032,7 +3410,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Medio Campidano"
    }
   },
   "layers/amministrativi/italia/regioni/sardegna/sardegna.geojson": {
@@ -3048,7 +3428,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Sardegna"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ag/ag.geojson": {
@@ -3064,7 +3446,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Agrigento"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ag/comuni/comuni.geojson": {
@@ -3080,7 +3464,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Agrigento"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/cl/cl.geojson": {
@@ -3096,7 +3482,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Caltanissetta"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/cl/comuni/comuni.geojson": {
@@ -3112,7 +3500,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Caltanissetta"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ct/comuni/comuni.geojson": {
@@ -3128,7 +3518,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Catania"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/ct/ct.geojson": {
@@ -3144,7 +3536,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Catania"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/en/comuni/comuni.geojson": {
@@ -3160,7 +3554,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Enna"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/en/en.geojson": {
@@ -3176,7 +3572,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Enna"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/me/comuni/comuni.geojson": {
@@ -3192,7 +3590,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Messina"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/me/me.geojson": {
@@ -3208,7 +3608,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Messina"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/pa/comuni/comuni.geojson": {
@@ -3224,7 +3626,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Palermo"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/pa/pa.geojson": {
@@ -3240,7 +3644,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Palermo"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/province.geojson": {
@@ -3256,7 +3662,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Sicilia"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/rg/comuni/comuni.geojson": {
@@ -3272,7 +3680,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Ragusa"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/rg/rg.geojson": {
@@ -3288,7 +3698,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Ragusa"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/sr/comuni/comuni.geojson": {
@@ -3304,7 +3716,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Siracusa"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/sr/sr.geojson": {
@@ -3320,7 +3734,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Siracusa"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/tp/comuni/comuni.geojson": {
@@ -3336,7 +3752,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Trapani"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/province/tp/tp.geojson": {
@@ -3352,7 +3770,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Trapani"
    }
   },
   "layers/amministrativi/italia/regioni/sicilia/sicilia.geojson": {
@@ -3368,7 +3788,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Sicilia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ar/ar.geojson": {
@@ -3384,7 +3806,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Arezzo"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ar/comuni/comuni.geojson": {
@@ -3400,7 +3824,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Arezzo"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/fi/comuni/comuni.geojson": {
@@ -3416,7 +3842,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Firenze"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/fi/fi.geojson": {
@@ -3432,7 +3860,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Firenze"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/gr/comuni/comuni.geojson": {
@@ -3448,7 +3878,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Grosseto"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/gr/gr.geojson": {
@@ -3464,7 +3896,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Grosseto"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/li/comuni/comuni.geojson": {
@@ -3480,7 +3914,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Livorno"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/li/li.geojson": {
@@ -3496,7 +3932,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Livorno"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/lu/comuni/comuni.geojson": {
@@ -3512,7 +3950,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Lucca"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/lu/lu.geojson": {
@@ -3528,7 +3968,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Lucca"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ms/comuni/comuni.geojson": {
@@ -3544,7 +3986,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Massa-Carrara"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/ms/ms.geojson": {
@@ -3560,7 +4004,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Massa-Carrara"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pi/comuni/comuni.geojson": {
@@ -3576,7 +4022,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Pisa"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pi/pi.geojson": {
@@ -3592,7 +4040,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Pisa"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/po/comuni/comuni.geojson": {
@@ -3608,7 +4058,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Prato"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/po/po.geojson": {
@@ -3624,7 +4076,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Prato"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/province.geojson": {
@@ -3640,7 +4094,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Toscana"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pt/comuni/comuni.geojson": {
@@ -3656,7 +4112,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Pistoia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/pt/pt.geojson": {
@@ -3672,7 +4130,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Pistoia"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/si/comuni/comuni.geojson": {
@@ -3688,7 +4148,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Siena"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/province/si/si.geojson": {
@@ -3704,7 +4166,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Siena"
    }
   },
   "layers/amministrativi/italia/regioni/toscana/toscana.geojson": {
@@ -3720,7 +4184,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Toscana"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/bz/bz.geojson": {
@@ -3736,7 +4202,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Bolzano/Bozen"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/bz/comuni/comuni.geojson": {
@@ -3752,7 +4220,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Bolzano/Bozen"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/province.geojson": {
@@ -3768,7 +4238,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Trentino-Alto Adige/Südtirol"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/tn/comuni/comuni.geojson": {
@@ -3784,7 +4256,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Trento"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/province/tn/tn.geojson": {
@@ -3800,7 +4274,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Trento"
    }
   },
   "layers/amministrativi/italia/regioni/trentino-alto-adige-sudtirol/trentino-alto-adige-sudtirol.geojson": {
@@ -3816,7 +4292,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Trentino-Alto Adige/Südtirol"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/pg/comuni/comuni.geojson": {
@@ -3832,7 +4310,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Perugia"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/pg/pg.geojson": {
@@ -3848,7 +4328,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Perugia"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/province.geojson": {
@@ -3864,7 +4346,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Umbria"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/tr/comuni/comuni.geojson": {
@@ -3880,7 +4364,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Terni"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/province/tr/tr.geojson": {
@@ -3896,7 +4382,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Terni"
    }
   },
   "layers/amministrativi/italia/regioni/umbria/umbria.geojson": {
@@ -3912,7 +4400,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Umbria"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/province/ao/ao.geojson": {
@@ -3928,7 +4418,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Valle d'Aosta/Vallée d'Aoste"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/province/ao/comuni/comuni.geojson": {
@@ -3944,7 +4436,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Valle d'Aosta/Vallée d'Aoste"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/province/province.geojson": {
@@ -3960,7 +4454,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Valle d'Aosta/Vallée d'Aoste"
    }
   },
   "layers/amministrativi/italia/regioni/valle-d-aosta-vallee-d-aoste/valle-d-aosta-vallee-d-aoste.geojson": {
@@ -3976,7 +4472,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Valle d'Aosta/Vallée d'Aoste"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/bl/bl.geojson": {
@@ -3992,7 +4490,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Belluno"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/bl/comuni/comuni.geojson": {
@@ -4008,7 +4508,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Belluno"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/pd/comuni/comuni.geojson": {
@@ -4024,7 +4526,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Padova"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/pd/pd.geojson": {
@@ -4040,7 +4544,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Padova"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/province.geojson": {
@@ -4056,7 +4562,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Province",
+    "place": "Veneto"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ro/comuni/comuni.geojson": {
@@ -4072,7 +4580,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Rovigo"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ro/ro.geojson": {
@@ -4088,7 +4598,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Rovigo"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/tv/comuni/comuni.geojson": {
@@ -4104,7 +4616,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Treviso"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/tv/tv.geojson": {
@@ -4120,7 +4634,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Treviso"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ve/comuni/comuni.geojson": {
@@ -4136,7 +4652,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Venezia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/ve/ve.geojson": {
@@ -4152,7 +4670,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Venezia"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vi/comuni/comuni.geojson": {
@@ -4168,7 +4688,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Vicenza"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vi/vi.geojson": {
@@ -4184,7 +4706,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Vicenza"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vr/comuni/comuni.geojson": {
@@ -4200,7 +4724,9 @@
     "color": "#27ae60",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Comune"
+    "item": "Comune",
+    "kind": "Comuni",
+    "place": "Verona"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/province/vr/vr.geojson": {
@@ -4216,7 +4742,9 @@
     "color": "#2980b9",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Provincia"
+    "item": "Provincia",
+    "kind": "Provincia",
+    "place": "Verona"
    }
   },
   "layers/amministrativi/italia/regioni/veneto/veneto.geojson": {
@@ -4232,7 +4760,9 @@
     "color": "#8e44ad",
     "source": "ISTAT, via Openpolis geojson-italy",
     "url": "https://github.com/guglielmo/geojson-italy",
-    "item": "Regione"
+    "item": "Regione",
+    "kind": "Regione",
+    "place": "Veneto"
    }
   },
   "layers/sociali/italia/regioni/lazio/province/rm/comuni/roma/centri-sociali/centri-sociali.geojson": {

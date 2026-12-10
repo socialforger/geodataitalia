@@ -16,7 +16,7 @@ THEMES = {
     "sociali": "Sociali",
     "urbanistici": "Urbanistici",
 }
-KEYS = ("name", "group", "color", "source", "url", "item")
+KEYS = ("name", "group", "color", "source", "url", "item", "kind", "place")
 
 
 def geometry_of(features):
@@ -59,6 +59,53 @@ for p in sorted(list(base.rglob("*.geojson")) + list(base.rglob("*.csv"))):
     files[rel] = {"kind": theme, "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(),
                   "features": n, "geometry": geom, "license": meta.get("license", "unknown"),
                   "meta": {k: meta[k] for k in KEYS if k in meta}}
+
+# A unitary description of every administrative layer: "kind" (small line above: Regione, Province, Comuni,
+# Municipi...) and "place" (the names, from the region down: "Lazio · Roma · Roma"). The names come from the
+# files of the single areas (regioni/lazio/lazio.geojson, province/rm/rm.geojson, comuni/roma/roma.geojson).
+SEP = " \u00b7 "
+STRIP = ("Regione ", "Provincia ", "Comune di ", "Comune ")
+def clean(n):
+    for pre in STRIP:
+        if n.startswith(pre):
+            return n[len(pre):]
+    return n
+SUBKIND = {"municipi": "Municipi", "quartieri": "Quartieri", "zone-urbanistiche": "Zone urbanistiche"}
+def parts_of(rel):
+    q = rel.split("/")
+    return q[3:] if q[:3] == ["layers", "amministrativi", "italia"] else None  # regioni/lazio/province/rm/comuni/roma/...
+names = {}
+for rel, f in files.items():
+    q = parts_of(rel)
+    if q and len(q) >= 3 and q[-1] == q[-2] + ".geojson" and q[-3] in ("regioni", "province", "comuni"):
+        names[tuple(q[:-1])] = clean(f["meta"].get("name", q[-2]))
+for rel, f in files.items():
+    q = parts_of(rel)
+    if not q or q[0] != "regioni":
+        continue
+    stem = q[-1][:-8] if q[-1].endswith(".geojson") else q[-1]
+    d = q[:-1]                              # the folders: ["regioni", "lazio", "province", "rm", "comuni", "roma", "municipi"]
+    kind, chain = None, []
+    if len(q) == 2:                         # regioni/regioni.geojson
+        kind, chain = "Regioni", ["Italia"]
+    else:
+        chain.append(names.get(tuple(d[:2]), d[1].capitalize()))
+        if len(d) == 2:                     # regioni/lazio/lazio.geojson
+            kind = "Regione"
+        elif len(d) == 3:                   # regioni/lazio/province/province.geojson
+            kind = "Province"
+        else:
+            chain.append(names.get(tuple(d[:4]), d[3].upper()))
+            if len(d) == 4:                 # .../province/rm/rm.geojson
+                kind = "Provincia"
+            elif len(d) == 5:               # .../rm/comuni/comuni.geojson
+                kind = "Comuni"
+            else:
+                chain.append(names.get(tuple(d[:6]), d[5].capitalize()))
+                kind = "Comune" if len(d) == 6 else (SUBKIND.get(stem) or f["meta"].get("kind"))
+    if kind:
+        f["meta"].setdefault("kind", kind)
+        f["meta"].setdefault("place", chain[-1])
 
 version = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
 (ROOT / "manifest.json").write_text(json.dumps({"version": version, "files": files}, indent=1, ensure_ascii=False), encoding="utf-8")
