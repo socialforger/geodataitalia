@@ -2,7 +2,7 @@
 """Build lazy-loading territory indexes (index.json) for the drill-down navigator.
 
 Usage: python3 make_territori.py <repo_root>
-Reads layers/amministrativi/italia/regioni/** and writes index.json files:
+Reads layers/territories/italia/regioni/** and writes index.json files:
   regioni/index.json                         -> regions
   regioni/<reg>/province/index.json          -> provinces of the region
   .../province/<sigla>/comuni/index.json     -> comuni of the province
@@ -14,7 +14,7 @@ Each node: {name, code, level, bbox, geometry:{file,key,value}, children?}
 import json, os, sys
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
-BASE = os.path.join(ROOT, "layers", "amministrativi", "italia", "regioni")
+BASE = os.path.join(ROOT, "layers", "territories", "italia", "regioni")
 
 # sub-area layers inside a comune folder: folder -> (name key, code key, label)
 SUBAREAS = {

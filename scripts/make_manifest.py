@@ -5,8 +5,8 @@ Usage: python3 make_manifest.py <repo_root>
 Scans layers/**/*.geojson (skips index.json) and writes <repo_root>/manifest.json.
 Output: {version, files:{<path>:{kind, bytes, sha256, features, license, meta, role, theme, geo, bbox}}} (same shape as before).
   kind     unchanged (top-level folder). New fields are additive:
-  role     "boundary" (layers/amministrativi) or "data" (any other theme)
-  theme    folder under layers/ (amministrativi, sociali, urbanistici, ...)
+  role     "boundary" (layers/territories) or "data" (any other theme)
+  theme    theme folder under layers/themes/ ("territori" for layers/territories)
   geo      territory the file belongs to, from its path:
            {"regione": "lazio", "provincia": "rm", "comune": "roma"}  ({} = national)
   Metadata comes from the GeoJSON "meta" member, completed by a sibling metadata.json.
@@ -45,7 +45,9 @@ for dp, dn, fn in os.walk(LAYERS):
         p = os.path.join(dp, f)
         rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
         parts = rel.split("/")                     # layers, theme, italia, ...
-        theme = parts[1]
+        territory = parts[1] == "territories"       # layers/territories/italia/... or layers/themes/<theme>/italia/...
+        theme = "territori" if territory else parts[2]
+        geo_parts = parts[parts.index("italia") + 1:] if "italia" in parts else []   # geography = the folders after italia/
         raw = open(p, "rb").read()
         d = json.loads(raw)
         xs, ys = [], []
@@ -59,8 +61,8 @@ for dp, dn, fn in os.walk(LAYERS):
                 meta.setdefault(k, v)
         items.append((rel, {
             "kind": parts[0],                      # unchanged: top-level folder (layers)
-            "role": "boundary" if theme == "amministrativi" else "data",
-            "theme": theme, "geo": geo_from(parts[3:]),
+            "role": "boundary" if territory else "data",
+            "theme": theme, "geo": geo_from(geo_parts),
             "bbox": [round(min(xs), 5), round(min(ys), 5), round(max(xs), 5), round(max(ys), 5)] if xs else None,
             "features": len(d.get("features", [])), "bytes": len(raw),
             "sha256": hashlib.sha256(raw).hexdigest(),
