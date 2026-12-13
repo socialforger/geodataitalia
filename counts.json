@@ -1,16 +1,4 @@
 {
- "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/centri-sociali/centri-sociali.geojson": {
-  "municipality": {
-   "RM Roma": 92
-  },
-  "province": {
-   "Roma": 92
-  },
-  "region": {
-   "Lazio": 92
-  },
-  "total": 92
- },
  "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/csaq/csaq.geojson": {
   "municipality": {
    "RM Roma": 133
@@ -23,7 +11,7 @@
   },
   "total": 133
  },
- "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/occupazioni-roma/occupazioni-roma.geojson": {
+ "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/occupazioni/occupazioni-roma.geojson": {
   "municipality": {
    "RM Castel Gandolfo": 1,
    "RM Frascati": 2,
