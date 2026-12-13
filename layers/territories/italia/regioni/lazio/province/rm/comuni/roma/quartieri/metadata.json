@@ -1,8 +1,7 @@
 {
-  "title": "Quartieri di Roma Capitale (334, geografia 2026)",
-  "type": "amministrativi",
-  "item": "Quartiere",
-  "features": 334,
+  "title": "Quartieri, rioni e zone funzionali di Roma Capitale (334 + 22 + 101, geografia 2026)",
+  "type": "boundaries",
+  "features": 457,
   "crs": "EPSG:4326",
   "id_field": "codice",
   "source": "Roma Capitale, GeoRoma geoportal (aree della deliberazione n. 150/2026)",
@@ -10,7 +9,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Fonte: Roma Capitale - Geoportale di Roma Capitale (CC BY 4.0 / Art. 52 D.Lgs. 82/2005)",
-  "modifications": "File received as is (derived from quartieri-roma-2026 by Urbe Hub).",
+  "modifications": "Quartieri and rioni as received (derived from quartieri-roma-2026 by Urbe Hub); the 101 zone funzionali added to the same file with tipo ZONA FUNZIONALE.",
   "notes": "CC BY 4.0 as the default licence of Roma Capitale open data; the geoportal does not declare a licence on this specific layer (see THIRD_PARTY.md of urbe-hub/quartieri-roma-2026).",
   "territory": {
     "country": "IT",
