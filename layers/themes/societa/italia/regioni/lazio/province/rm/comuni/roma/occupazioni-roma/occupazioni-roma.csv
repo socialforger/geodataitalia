@@ -1,0 +1,191 @@
+﻿ID,Categoria,Sottocategoria,Nome Occupazione,Indirizzo,Comune,Sgomberato,Anno inizio,Anno fine,Famiglie,Proprietà,Organizzazione,Uso
+1,Occupazione,Occupazione abitativa,MARIA ADELAIDE,via Maria Adelaide 14,Roma,si,2005,2021,76,Regione Lazio,Action,uffici
+2,Occupazione,Occupazione abitativa,CASETTE,via delle Sette Chiese 186,Roma,no,2003,,10,Daunia srl,Action,residenziale
+3,Occupazione,Occupazione abitativa,CARLO FELICE,via Carlo Felice 69,Roma,si,2004,2019,34,Banca d’Italia,Action,residenziale
+4,Occupazione,Occupazione abitativa,CIAMARRA,via Antonio Ciamarra 50,Roma,no,2005,,,,Action,
+5,Occupazione,Occupazione abitativa,MARCHISIO,via Marchisio,Roma,no,2007,,55,Soc. Como srl,Action,residenziale
+6,Occupazione,Occupazione abitativa,AMEDEO II,via Amedeo II 10,Roma,no,2008,,30,Poste,Action,uffici
+7,Occupazione,Occupazione abitativa,TEMPESTA,via Tempesta 262,Roma,no,2009,,45,CavalieriMalta,Action,uffici
+8,Occupazione,Occupazione abitativa,TUSCOLANA 1782,via Tuscolana 1782,Roma,no,2012,,80,Ciaccia Appalti,Action,residenziale
+9,Occupazione,Occupazione abitativa,SPIN TIME LABS,via di Santa Croce in Gerusalemme 55,Roma,si,2013,2026,180,FIP,Action,uffici Inpdap
+10,Occupazione,Occupazione abitativa,CAPITINI,via Aldo Capitini,Roma,no,2012,,45,Caltagirone,Action,residenziale
+11,Occupazione,Occupazione abitativa,ATTILIO PECILE,piazza Attilio Pecile,Roma,no,2013,,60,Rho immobiliare,Action,uffici
+12,Occupazione,Occupazione abitativa,VOLONTE,via Volonte 9,Roma,no,2007,,45,Privato,Bpm,residenziale
+13,Occupazione,Occupazione abitativa,SPALLA,via Erminio Spalla 53,Roma,no,2008,,115,Delrica srl,Bpm,uffici
+14,Occupazione,Occupazione abitativa,METROPOLIZ,via Prenestina 913,Roma,no,2009,,105,Salini/Fiorucci,Bpm,Industriale
+15,Occupazione,Occupazione abitativa,CASAL BOCCONE,via Casal Boccone 112,Roma,no,2011,,102,Idea fimit sgr,Bpm,casa di riposo
+16,Occupazione,Occupazione abitativa,QUATTRO STELLE,via Prenestina 944,Roma,no,2012,,,,Bpm,
+17,Occupazione,Occupazione abitativa,DELLE PROVINCE,viale delle Province 196,Roma,si,2012,2022,120,FIP,Bpm,uffici
+18,Occupazione,Occupazione abitativa,LA STAMPA,via Tiburtina 1099,Roma,no,2013,,100,Eurografica srl,Bpm,uffici e Ind
+19,Occupazione,Occupazione abitativa,OSTUNI,via Ostuni 7/9,Roma,no,1998,,30,Ater,Action/Coordinamento Cittadino Lotta per la Casa,uffici
+20,Occupazione,Occupazione abitativa,PELLIZZI,via Bruno Pellizzi 101,Roma,no,2002,,48,Inpdap,Coordinamento Cittadino Lotta per la Casa,uffici
+21,Occupazione,Occupazione abitativa,PORTO FLUVIALE,via del Porto Fluviale 12/18,Roma,no,2003,,156,Demanio,Coordinamento Cittadino Lotta per la Casa,Caserma
+22,Occupazione,Occupazione abitativa,CASALE DE MERODE,via del Casale De Merode 6,Roma,no,2005,,140,Ipab San Michele,Coordinamento Cittadino Lotta per la Casa,sanitario
+23,Occupazione,Occupazione abitativa,RADIOTELEGRAFISTI,via dei Radiotelegrafisti 44,Roma,no,2008,,93,Cotral,Coordinamento Cittadino Lotta per la Casa,uffici
+24,Occupazione,Occupazione abitativa,DEPERO,via Fortunato Depero 24,Roma,no,2011,,205,Inpdap,Movimento per il diritto all'abitare,industriale
+26,Occupazione,Autorecupero abitativo,SPENCER,via Herbert Spencer 282,Roma,no,1999,,45,Comune,,residenziale
+27,Occupazione,Autorecupero abitativo,POLLIO,via Alberto Pollio 84,Roma,no,1997,,32,Comune,,residenziale
+28,Occupazione,Occupazione abitativa,GIOVANNINI,via Sandro Giovannini 16,Roma,no,1998,,,,Coordinamento Cittadino Lotta per la Casa,
+29,Occupazione,Occupazione abitativa,S. TOMMASO D'AQUINO,via S.Tommaso D'Aquino 11a,Roma,no,1995,,,,Occupazione spontanea,
+30,Occupazione,Occupazione abitativa,CARAVAGGIO,via del Caravaggio 99,Roma,si,2013,2021,150,Armellini,Coordinamento Cittadino Lotta per la Casa,uffici
+31,Occupazione,Occupazione abitativa,TOR CARBONE,via di Tor Carbone 218,Roma,no,2014,,,,Coordinamento Cittadino Lotta per la Casa,
+32,Occupazione,Occupazione abitativa,CORSO ITALIA,corso Italia 108,Roma,no,2007,,,,Occupazione spontanea,
+33,Occupazione,Occupazione abitativa,POLICLINICO,via Policlinico 137,Roma,si,2009,2023,110,BNP,Bpm,residenziale
+34,Occupazione,Autorecupero abitativo,SOREL,via Georges Sorel 6,Roma,no,2009,,50,Provincia di Roma,,scuola
+35,Occupazione,Occupazione abitativa,TORREVECCHIA,via di Torrevecchia 156,Roma,si,2012,2022,182,Soc. Privata,Coordinamento Cittadino Lotta per la Casa,casa di riposo
+36,Occupazione,Occupazione abitativa,SAMBUCI,via Sambuci 3,Roma,no,2013,,265,Finmeccanica,Coordinamento Cittadino Lotta per la Casa,uffici
+37,Occupazione,Occupazione abitativa,BATTISTINI,via Mattia Battistini 117,Roma,no,2013,,365,Enasarco,Coordinamento Cittadino Lotta per la Casa,uffici
+38,Occupazione,Occupazione abitativa,QUINTAVALLE,via Quintavalle 68,Roma,si,2013,2017,110,Soc. Privata,Coordinamento Cittadino Lotta per la Casa,uffici
+39,Occupazione,Occupazione abitativa,MONFORTANI,via Prenestina 1391,Roma,si,2015,2017,,,Occupazione spontanea,
+40,Occupazione,Occupazione abitativa,TIBURTINA 770,via Tiburtina 770,Roma,no,2013,,71,Società Mambrini,Bpm,uffici
+41,Occupazione,Occupazione abitativa,TOR DE' SCHIAVI,via Tor De Schiavi 101,Roma,no,2013,,30,Acea,Comitato lotta,uffici
+42,Occupazione,Occupazione abitativa,BIBULO,via Lucio Calpurnio Bibulo 13,Roma,no,2005,,50,Soc. Privata,Action,residenziale
+43,Occupazione,Occupazione abitativa,RESIDENCE ANIENE,via Tiburtina 1064,Roma,no,2013,,120,Gianni,Coordinamento Cittadino Lotta per la Casa,Albergo
+44,Occupazione,Occupazione abitativa,BALESTRINI,via Carlo Balestrini 34,Roma,no,2013,,35,Vicariato,Bpm,uffici
+45,Occupazione,Occupazione abitativa,TIBURTINA 1231,via Tiburtina 1231,Roma,no,2013,,,,Occupazione spontanea,
+46,Occupazione,Occupazione abitativa,BORROMEO,via Federico Borromeo 67,Roma,no,1994,,,,Occupazione spontanea,
+47,Occupazione,Occupazione abitativa,EX CASA DEL POPOLO,via Valle Aurelia 37,Roma,si,2001,2018,,,Occupazione spontanea,
+48,Occupazione,Occupazione abitativa,COLLATINA,via Collatina 388,Roma,no,2004,,500,Idea fimit sgr,NetNet,uffici Inpdap
+49,Occupazione,Occupazione abitativa,SELAM PALACE,via Arrigo Cavaglieri 8,Roma,no,2006,,800,Enasarco,Occupazione spontanea,uffici
+50,Occupazione,Occupazione abitativa,PALOMBO LIBERATO,via Liberato Palenco 60,Roma,no,2024,,,,CSOA,
+51,Occupazione,Occupazione abitativa,MACAO,via del Macao 8,Roma,si,2012,2026,20,Regione Lazio,Occupazione spontanea,residenziale
+52,Occupazione,Occupazione abitativa,CARTATONE,v. Cartatone 3,Roma,si,2013,2017,800,Idea fimit sgr,Coord/spontaneo,uffici
+53,Occupazione,Occupazione abitativa,MORANDI,viale Giorgio Morandi,Roma,si,2002,2009,,,Occupazione spontanea,
+54,Occupazione,Occupazione abitativa,CARDINAL CAPRANICA,via Card. Capranica 37,Roma,si,2013,2019,54,Comune,Occupazione spontanea,scuola
+56,Occupazione,Occupazione sociale,CIP - CENTRO INIZIATIVA POPOLARE,via dei Ciliegi 42,Roma,no,1990,,,,CSOA,
+57,Occupazione,Occupazione sociale,TORRE MAURA OCCUPATA,via Averle 12,Roma,si,1992,2024,,,CSOA,
+58,Occupazione,Occupazione sociale,CASE VECCHIE OCCUPATE,via Dragoncello 71,Roma,si,2015,2015,,,CSOA,
+59,Occupazione,Occupazione sociale,LAB!PUZZLE,via Monte Meta 21,Roma,no,2011,,,,CSOA,
+60,Occupazione,Occupazione sociale,ALEXIS,via Ostiense 124,Roma,si,2012,2017,50,Acea,CSOA,residenziale
+61,Occupazione,Occupazione sociale,MUSHROOMS,via Partini 20,Roma,si,2013,2018,,,CSOA,
+62,Occupazione,Occupazione sociale,L38 SQUAT,via Giuliotti,Roma,si,1991,2026,,,CSOA,
+63,Occupazione,Occupazione sociale,ATENEO OCCUPATO,via Ottone Fattiboni 1,Roma,no,2000,,,,CSOA,
+64,Occupazione,Occupazione sociale,ZK (ZERO KONTROLLO),via Epaminonda 12,Roma,si,2002,2026,,,CSOA,
+65,Occupazione,Occupazione sociale,BENCIVENGA OCCUPATO,via Generale Roberto Bencivenga 15,Roma,si,2001,2026,,,CSOA,
+66,Occupazione,Occupazione sociale,ACROBAX,via della Vasca Navale 6,Roma,no,2002,,,,CSOA,
+67,Occupazione,Occupazione sociale,FORTE PRENESTINO,via Delpino 187,Roma,no,1986,,,,CSOA,
+68,Occupazione,Occupazione sociale,AURO E MARCO,viale dei Caduti nella Guerra di Liberazione 268,Roma,no,1992,,,,CSOA,
+69,Occupazione,Occupazione sociale,EX SNIA VISCOSA,via Prenestina 173,Roma,no,1995,,,,CSOA,
+70,Occupazione,Occupazione sociale,LA STRADA,via Passino 24,Roma,no,1994,,,,CSOA,
+71,Occupazione,Occupazione sociale,STRIKE,via Umberto Partini 21,Roma,no,2002,,,,CSOA,
+72,Occupazione,Occupazione sociale,SPARTACO,via Selinunte 57,Roma,no,1999,,,,CSOA,
+73,Occupazione,Occupazione sociale,RICOMINCIO DAL FARO,via del Trullo 330,Roma,si,1987,2024,,,CSOA,
+74,Occupazione,Occupazione sociale,ZONA RISCHIO,via Pietralata,Roma,no,1986,,,,CSOA,
+75,Occupazione,Occupazione sociale,ASTRA,via Capraia 19,Roma,no,2008,,,,CSOA,
+76,Occupazione,Occupazione sociale,CASETTA ROSSA,via Magnaghi 14,Roma,no,2001,,,,CSOA,
+77,Occupazione,Occupazione sociale,"EL ""CHE""NTRO SOCIALE TORBELLAMONACA",largo Ferruccio Mengaroni 11/25,Roma,no,1993,,,,CSOA,
+78,Occupazione,Occupazione sociale,ESC,via dei Volsci 159,Roma,no,2009,,,,CSOA,
+79,Occupazione,Occupazione sociale,EX LAVANDERIA,p.zza Santa Maria della Pieta 5,Roma,si,2004,2021,,,CSOA; Coordinamento Cittadino Lotta per la Casa,
+80,Occupazione,Occupazione sociale,INTIFADA,via di Casal Bruciato 15,Roma,no,1988,,,,CSOA,
+81,Occupazione,Occupazione sociale,LA TORRE,via Bertero 13,Roma,no,1994,,,,CSOA,
+82,Occupazione,Occupazione sociale,SCUP!,via della Stazione Tuscolana 84,Roma,si,2012,2023,,,CSOA,
+83,Occupazione,Occupazione sociale,LSA 100CELLE,v.le Primavera 319,Roma,no,1999,,,,CSOA,
+84,Occupazione,Occupazione sociale,100CELLE APERTE,via delle Resede 5,Roma,no,1994,,,,CSOA,
+85,Occupazione,Occupazione sociale,V ZONA,via Lussinpiccolo 19,Roma,no,2015,,,,CSOA,
+86,Occupazione,Occupazione sociale,COMMUNIA,via Scalo San Lorenzo 33,Roma,no,2013,,,,CSOA,
+88,Occupazione,Occupazione sociale,CAGNE SCIOLTE,via Ostiense 137,Roma,no,2013,,,,CSOA,
+89,Occupazione,Occupazione sociale,CASALE ALBA 2,via Gina Mazza,Roma,no,2012,,,,CSOA,
+90,Occupazione,Occupazione sociale,ARARAT,piazza Dino Frisullo,Roma,no,1999,,,,CSOA,
+91,Occupazione,Occupazione sociale,EX S1,via Bacciarini 12,Roma,no,2004,,,,CSOA,
+92,Occupazione,Occupazione sociale,DOPOSCUOLA POPOLARE QUARTICCIOLO,p.za del Quarticciolo,Roma,no,2020,,,,CSOA,
+93,Occupazione,Occupazione sociale,CASA DEL POPOLO GIUSEPPE TANAS,via G.Casanate 2a,Roma,si,1996,2021,,,CSOA,
+94,Occupazione,Occupazione sociale,CASALE PODERE ROSA,via Diego Fabbri,Roma,no,1993,,,,CSOA,
+95,Occupazione,Occupazione sociale,CASA INTERNAZIONALE DELLE DONNE,via della Lungara 19,Roma,no,1987,,,,CSOA,
+96,Occupazione,Occupazione sociale,GRANMA,via dei Lucani 11,Roma,no,2019,,,,CSOA,
+97,Occupazione,Occupazione sociale,MAGAZZINI POPOLARI CASALBERTONE,via B. Oreca 61,Roma,no,2008,,,,CSOA,
+98,Occupazione,Occupazione sociale,NED PUNTO SOLIDALE MARRANELLA,via Dulceri 211,Roma,no,2015,,,,CSOA,
+99,Occupazione,Occupazione sociale,NIDO DI VESPE,via dei Ciceri 131,Roma,no,2000,,,,CSOA,
+100,Occupazione,Occupazione sociale,TRE SERRANDE OCCUPATO,Citta Universitaria La Sapienza,Roma,si,2014,2021,,,CSOA,
+101,Occupazione,Occupazione sociale,DE LOLLIS UNDERGROUND,via Cesare De Lollis 22,Roma,no,2013,,80,Soc. Privata,Action,uffici
+102,Occupazione,Occupazione sociale,NUOVO CINEMA PALAZZO,piazza dei Sanniti 9/a,Roma,si,2011,2020,,,CSOA,
+103,Occupazione,Occupazione sociale,BILANCIONE OCCUPATO,viale Claudio Caligari,Fiumicino,si,2013,2026,,,CSOA,
+104,Occupazione,Occupazione sociale,IL GRANDE COCOMERO,via dei Marsi 77,Roma,no,1993,,,,CSOA,
+105,Occupazione,Occupazione sociale,GARAGE ZERO,via Trevisi 9,Roma,no,2008,,,,CSOA,
+106,Occupazione,Occupazione sociale,LA CITTA DELL'UTOPIA,via Valeriano 3f,Roma,no,2003,,,,CSOA,
+107,Occupazione,Occupazione sociale,MAAM,via Prenestina 913,Roma,no,2012,,,,CSOA,
+108,Occupazione,Occupazione sociale,CENTRO CULTURA POPOLARE TUFELLO,via Capraia 81,Roma,no,1985,,,,CSOA,
+109,Occupazione,Occupazione sociale,OFFICINE ZERO,via Partini 23,Roma,no,2013,2019,20,Officine Rsi,CSOA,industriale
+110,Occupazione,Occupazione sociale,PALESTRA POPOLARE GRUPPO SPORTIVO GROTTAROSSA,via Cassia 718,Roma,no,2024,,,,PP,
+111,Occupazione,Occupazione sociale,CASA DELLA PACE,via di Monte Testaccio 22,Roma,no,1984,2024,,,CSOA,
+112,Occupazione,Occupazione sociale,ARCHIVIO STORICO VISCOSA - MARIA BACCANTE,via Prenestina 175,Roma,no,2015,,,,CSOA,
+113,Occupazione,Occupazione sociale,KOLLATINO UNDERGROUND,via Georges Sorel 10,Roma,no,2002,,,,CSOA,
+114,Occupazione,Occupazione sociale,CENTRO POP. SAN BASILIO FABRIZIO CERUSO,v. G.Mechelli 32,Roma,no,2015,,,,CSOA,
+115,Occupazione,Occupazione sociale,CASALE GARIBALDI (Casilino23),via Romolo Balzani 87,Roma,no,1988,,,,CSOA,
+116,Occupazione,Occupazione sociale,PALESTRA POPOLARE SAN LORENZO,via dei Volsci 94,Roma,no,2001,,,,PP,
+117,Occupazione,Occupazione sociale,PALESTRA VALERIO VERBANO,via delle Isole Curzolane 131,Roma,no,2008,,,,PP,
+118,Occupazione,Occupazione sociale,LUCHA Y SIESTA,via Lucio Sestio 10,Roma,no,2008,,25,Atac,Action,uffici
+119,Occupazione,Occupazione sociale,AMBULATORIO POPOLARE ROMA EST,via Ostuni 4,Roma,no,2016,,,,CSOA,
+120,Occupazione,Occupazione sociale,CASA DI QUARTIERE QUARTICCIOLO,via Ugento 30,Roma,no,2021,,,,CSOA,
+121,Occupazione,Occupazione sociale,PALESTRA POPOLARE QUARTICCIOLO,via Trani 1,Roma,no,2015,,,,PP,
+122,Occupazione,Occupazione sociale,REVOLUTION,via Rodolfo Vignani,Roma,no,2014,,,,CSOA,
+123,Occupazione,Occupazione sociale,CORTO CIRCUITO,via Serafini 57,Roma,no,1992,,,,CSOA,
+124,Occupazione,Occupazione sociale,PALESTRA POPOLARE QUADRARO,v. Trevisi,Roma,no,2008,,,,PP,
+125,Occupazione,Occupazione sociale,CAMPO PARCO VILLA GORDIANI,viale della Venezia Giulia 48/a,Roma,si,2016,2018,,,CSOA,
+126,Occupazione,Occupazione sociale,PALESTRA POPOLARE COLLE SALARIO,largo Monte San Giusto 14,Roma,no,2021,,,,PP,
+127,Occupazione,Occupazione sociale,BACCELLI NET,via Orciano Pisano 9,Roma,no,2012,,,,CSOA,
+128,Occupazione,Occupazione sociale,"LAGO ""BULLICANTE"" EX SNIA-VISCOSA",via di Portonaccio 34,Roma,no,2014,,,,CSOA,
+129,Occupazione,Occupazione sociale,LEA BERTA CACERES,via Caffarella 13,Roma,si,2022,2022,,,CSOA,
+130,Occupazione,Occupazione sociale,OPS occupazione piantagione separatista,via G. Ancillotto,Roma,no,2022,,,,CSOA,
+131,Occupazione,Occupazione sociale,MACCHIA ROSSA,via Pieve Fonciana 82,Roma,no,1973,,,,CSOA,
+132,Occupazione,Occupazione sociale,GIARDINO LIBERATO CERTOSA,via Francesco Paciotti 1,Roma,no,2010,,,,CSOA,
+133,Occupazione,Occupazione sociale,LA QUERCIA (monumento naturale),via Antonio da Castello,Roma,no,2009,,,,CSOA,
+134,Occupazione,Occupazione sociale,COMITATO CERTOSA,piazza Ciro Principessa 14b,Roma,no,2019,,,,CSOA,
+135,Occupazione,Occupazione sociale,BERTA CACERES,via S. Latino 8,Roma,si,2023,2023,,,CSOA,
+136,Occupazione,Occupazione sociale,COMITATO MAMMUT,v. Pio Brizzarelli 17,Roma,no,2015,,,,CSOA,
+137,Occupazione,Occupazione sociale,TEATRO VOLTURNO,via Volturno 37,Roma,si,2008,2014,,,CSOA,
+138,Occupazione,Occupazione sociale,OFFICINE CIVICHE,via Arturo Malagoli 16,Ciampino,no,2017,,,,CSOA,
+139,Occupazione,Occupazione sociale,CIAMPINO BENE COMUNE,via Lucrezia Romana 33,Ciampino,no,2011,,,,CSOA,
+140,Occupazione,Occupazione sociale,RADIO ONDA ROSSA,via dei Volsci 56,Roma,no,1977,,,,CSOA,
+141,Occupazione,Occupazione sociale,VILLAGGIO GLOBALE,lungotevere Testaccio 1,Roma,no,1990,,,,CSOA,
+142,Occupazione,Occupazione sociale,SPAZIO SOC. ROBERTO SCIALABBA,via Calpurnio Fiamma 130,Roma,no,2012,,,,CSOA,
+143,Occupazione,Occupazione sociale,BRANCALEONE,via Levanna 11,Roma,no,1996,,,,CSOA,
+144,Occupazione,Occupazione sociale,ARCHIVIO DEI MOVIMENTI DI ROMA,via di Torpignattara 124,Roma,no,2018,,,,CSOA,
+145,Occupazione,Occupazione sociale,VOLSCI 86 CASA DELLA SOCIALITA',via dei Volsci 86,Roma,no,2023,,,,CSOA,
+146,Occupazione,Occupazione sociale,VIVIRO - luogo di quartiere,via Antonio Raimondi 37,Roma,no,2019,,,,CSOA,
+147,Occupazione,Occupazione sociale,V'ZONA,via Mozart 7,Roma,no,2009,,,,CSOA,
+148,Occupazione,Occupazione sociale,CHE GUEVARA,via Fontanellato 63,Roma,no,1991,,,,CSOA,
+149,Occupazione,Occupazione sociale,COMITATO POPOLARE DI VIA PASSINO 20,via Passino 20,Roma,no,1994,,,,CSOA,
+150,Occupazione,Occupazione sociale,GRUPPO ANARCHICO BAKUNIN-FAI,via Vettor Fausto 3,Roma,no,1986,,,,CSOA,
+151,Occupazione,Occupazione sociale,SPAZIO ANARCHICO 19 LUGLIO,via Rocco da Cesinale 18,Roma,no,2011,,,,CSOA,
+152,Occupazione,Occupazione sociale,TORTUGA,via Portuense 541,Roma,si,2023,2024,,,CSOA,
+153,Occupazione,Occupazione sociale,COMITATO BASTOGI,largo Don Giuseppe Diana / via Tarra,Roma,no,2018,,,,CSOA,
+154,Occupazione,Occupazione sociale,I PO',via Capo d'Acqua 2 (prima in v. del Giardino Vecchio),Marino,no,1987,,,,CSOA,
+155,Occupazione,Occupazione sociale,EX-DOPOLAVORO FERROVIARIO,piazza martiri d'Ungheria 1,Velletri,no,2015,,,,CSOA,
+156,Occupazione,Autorecupero abitativo,RIGOLA,via Rinaldo Rigola 26,Roma,no,1993,,,,Occupazione spontanea,
+157,Occupazione,Autorecupero abitativo,DEL LUNGO,via Isidoro del Lungo 50,Roma,no,1996,,,,Occupazione spontanea,
+158,Occupazione,Autorecupero abitativo,MARICA,via Marica 84,Roma,no,2004,,,,Occupazione spontanea,
+159,Occupazione,Autorecupero abitativo,COLOMBERTI,via Colomberti 43,Roma,no,2003,,,,Occupazione spontanea,
+160,Occupazione,Autorecupero abitativo,DE GRENET,via Filippo De Grenet 38,Roma,no,2005,,,,Occupazione spontanea,
+161,Occupazione,Autorecupero abitativo,MODENA,via Gustavo Modena,Roma,no,2006,,,,Occupazione spontanea,
+162,Occupazione,Autorecupero abitativo,SAREDO,via Saredo 9,Roma,no,2006,,,,Occupazione spontanea,
+163,Occupazione,Autorecupero abitativo,MONTE SAN GIUSTO,largo Monte S.Giusto 14,Roma,no,2000,,,,Coordinamento Cittadino Lotta per la Casa,
+164,Occupazione,Autorecupero abitativo,APPIANI,via Appiani 22,Roma,no,2010,,,,Occupazione spontanea,
+165,Occupazione,Autorecupero abitativo,ALZAVOLE,via delle Alzavole 23,Roma,no,2011,,,,Occupazione spontanea,
+166,Occupazione,Occupazione abitativa,TOR TRE TESTE,via Tor tre Teste 2,Roma,no,2012,,,,Bpm,
+167,Occupazione,Occupazione abitativa,OTTO MARZO,via dell'Impruneta,Roma,no,2007,,,,Occupazione spontanea,
+168,Occupazione,Occupazione abitativa,B.A.M.,via dei Castani 44,Roma,si,2008,2026,15,Privato,Bpm; CSOA,residenziale
+169,Occupazione,Occupazione sociale,SALA DA TE DEL PORTO FLUVIALE,via del Porto Fluviale 12,Roma,no,,,,,CSOA,
+170,Occupazione,Occupazione sociale,TEATRO DE MERODE,via Casale de' Merode 6,Roma,no,2005,,,,CSOA,
+171,Occupazione,Occupazione sociale,SPORTELLO DEGENERE,Universita La Sapienza,Roma,no,2021,,,,CSOA,
+172,Occupazione,Occupazione abitativa,RETI,Via dei Reti,Roma,si,2002,,25,Soc. Privata,Action,residenziale
+173,Occupazione,Occupazione abitativa,CANCELLERIA,Piazza della Cancelleria,Roma,si,2003,,35,Trimani,Obiettivo casa,residenziale
+174,Occupazione,Occupazione abitativa,CASTRENSE,Via Castrense,Roma,si,2003,,55,Vaselli,Action,scuola
+175,Occupazione,Occupazione abitativa,VERCELLI,Via Vercelli,Roma,si,2005,,35,Soc. Privata,Action,residenziale
+176,Occupazione,Occupazione abitativa,EX REGINA ELENA,ex Regina Elena-Via del C. Laurenziano,Roma,si,2007,,250,Sapienza,Action/Coordinamento Cittadino Lotta per la Casa,ospedale
+177,Occupazione,Occupazione abitativa,PORTONACCIO,Via di Portonaccio 36,Roma,si,2008,,15,,Bpm,uffici
+178,Occupazione,Occupazione abitativa,ACACIE,Via delle Acacie,Roma,si,2009,,40,Comune,Obiettivo casa,scuola
+179,Occupazione,Occupazione abitativa,MANZINI,Via Vincenzo Manzini,Roma,si,2009,,80,Coppola,Action,residenziale
+180,Occupazione,Occupazione abitativa,FORTEBRACCIO,Via Fortebraccio 30,Roma,no,2009,,25,Privato,Studenti,residenziale
+181,Occupazione,Occupazione abitativa,SCOLARI,Via Filippo Scolari 15/17,Roma,si,2010,,20,Soc. Veleda,Generazione P,commerciale
+182,Occupazione,Occupazione abitativa,TUSCOLANA,Via Tuscolana,Roma,si,2011,,45,Comune,Obiettivo casa,scuola
+183,Occupazione,Occupazione abitativa,EX-PENICILLINA,Fabbrica della Peniccilina Via Tiburtina,Roma,si,2012,,500,Privato,Occupazione spontanea,industriale
+184,Occupazione,Occupazione abitativa,COSTI,Via Raffaele Costi,Roma,si,2012,,60,Marronaro,Occupazione spontanea,residenziale
+185,Occupazione,Occupazione abitativa,PRENESTINA 144,Via Prenestina 144,Roma,no,2012,,220,Unicredit,Bpm,Alberghiero
+186,Occupazione,Occupazione abitativa,VISCOGLIOSI,Via Viscogliosi,Roma,si,2013,,60,Ex Inps,Ram,commerciale
+187,Occupazione,Occupazione abitativa,MUSA,Via Antonio Musa,Roma,si,2013,,30,Provincia di Roma,Studenti,uffici
+188,Occupazione,Occupazione abitativa,TIBURTINA 990,Via Tiburtina 990,Roma,si,2013,,5,Gerini/ Salesiani,Comitato lotta,teatro
+189,Occupazione,Occupazione abitativa,ROCCAGIOVANE,Via Roccagiovane 267,Roma,no,2013,,70,ex Lanciostory,Ram,industiale
+190,Occupazione,Occupazione abitativa,MIRRI,Via dei Mirri,Roma,si,2013,,500,ex Cotral,Occupazione spontanea,uffici
+191,Occupazione,Occupazione abitativa,PRENESTINA 216,Via Prenestina 216,Roma,si,2013,,15,Cavalieri Malta,Action,residenziale
+192,Occupazione,Occupazione abitativa,MORAVIA,Via Alberto Moravia 380,Roma,si,2013,,25,Scarpellini,Action,Cascinale
+193,Occupazione,Occupazione abitativa,CASTEL GANDOLFO,Castel Gandolfo,Castel Gandolfo,si,2013,,30,Vaselli,Action,residenziale

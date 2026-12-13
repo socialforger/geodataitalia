@@ -1,0 +1,9 @@
+{
+  "name": "Occupazioni di Roma",
+  "category": "Occupazione",
+  "description": "Spazi occupati a Roma: occupazioni abitative, sociali e autorecuperi. Sottocategoria nella colonna Sottocategoria.",
+  "file": "occupazioni-roma.csv",
+  "geocode": true,
+  "license": "CC0-1.0",
+  "sources": ["I.U.R. - Mappa delle occupazioni di Roma (iurmap.org)", "Google My Maps \"Occupazioni a Roma\""]
+}
