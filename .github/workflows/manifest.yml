@@ -3,14 +3,23 @@ on:
   push:
     branches: [main]
     paths: ["layers/**"]
+  schedule:
+    - cron: "17 2 * * *"   # every night, 02:17 UTC (03:17 in Rome in winter, 04:17 in summer)
   workflow_dispatch:
+concurrency:
+  group: update-manifest
+  cancel-in-progress: false
 permissions: {contents: write}
 jobs:
   manifest:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+      - run: python3 scripts/geocode_csv.py
+      - run: pip install shapely
+      - run: python3 scripts/add_territory.py
       - run: python3 scripts/make_manifest.py
       - run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
-          git add manifest.json; git diff --cached --quiet || (git commit -m "Update manifest" && git push)
+          git add -A manifest.json counts.json layers scripts; git diff --cached --quiet || (git commit -m "Update manifest" && git push)
