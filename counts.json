@@ -1,0 +1,44 @@
+{
+ "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/centri-sociali/centri-sociali.geojson": {
+  "municipality": {
+   "RM Roma": 92
+  },
+  "province": {
+   "Roma": 92
+  },
+  "region": {
+   "Lazio": 92
+  },
+  "total": 92
+ },
+ "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/csaq/csaq.geojson": {
+  "municipality": {
+   "RM Roma": 133
+  },
+  "province": {
+   "Roma": 133
+  },
+  "region": {
+   "Lazio": 133
+  },
+  "total": 133
+ },
+ "layers/themes/societa/italia/regioni/lazio/province/rm/comuni/roma/occupazioni-roma/occupazioni-roma.geojson": {
+  "municipality": {
+   "RM Castel Gandolfo": 1,
+   "RM Frascati": 2,
+   "RM Guidonia Montecelio": 4,
+   "RM Marino": 1,
+   "RM Roma": 149,
+   "RM Velletri": 1,
+   "RM Zagarolo": 3
+  },
+  "province": {
+   "Roma": 161
+  },
+  "region": {
+   "Lazio": 161
+  },
+  "total": 161
+ }
+}
